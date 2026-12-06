@@ -170,7 +170,8 @@ def plot_retrieval(configs: list[dict[str, Any]]) -> None:
 
 def plot_tradeoff(table: dict[str, dict[str, Any]]) -> None:
     fig, ax = plt.subplots(figsize=(7.2, 3.6))
-    names = list(table)
+    # Quote enforcement and the gate change no decision on the test split, so they are omitted.
+    names = ["closed book", "fixed k5 + quotes", "structured k5 + quotes", "structured k10 + quotes"]
     for key, color, shift, label in (
         ("answer_correctness", BLUE, -0.2, "correct on answerable (n=30)"),
         ("abstention_on_unanswerable", ORANGE, 0.2, "abstains on unanswerable (n=15)"),
@@ -180,7 +181,7 @@ def plot_tradeoff(table: dict[str, dict[str, Any]]) -> None:
             [i + shift for i in range(len(names))], values, 0.38, color=color, label=label
         )
         ax.bar_label(bars, fmt="%.2f", fontsize=8, padding=2)
-    ax.set_xticks(range(len(names)), [n.replace(" + ", "\n+ ") for n in names], fontsize=8)
+    ax.set_xticks(range(len(names)), [n.removesuffix(" + quotes") for n in names], fontsize=9)
     ax.set_ylim(0, 1.12)
     style(ax, "Answering versus abstaining")
     ax.legend(frameon=False, ncols=2, loc="upper center", bbox_to_anchor=(0.5, -0.2))
