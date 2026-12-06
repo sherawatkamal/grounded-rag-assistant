@@ -1,0 +1,5815 @@
+{
+  "provenance": {
+    "commit": "uncommitted",
+    "python": "3.12.5",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "packages": {
+      "faiss-cpu": "1.16.1",
+      "sentence-transformers": "6.3.0",
+      "langchain-text-splitters": "1.2.0"
+    },
+    "dataset_sha256": [
+      "3787127231c19b05d5800f892763532d85856ffe264f658286442f8c90afec14",
+      "0b56c516ffba5bb4280d0cc98d0a34b9b827f6a50993526a0035a1843def79c4"
+    ],
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
+  },
+  "configs": [
+    {
+      "split": "dev",
+      "chunking": "fixed",
+      "retrieval": "dense",
+      "n": 10,
+      "chunks": 841,
+      "truncated_chunk_rate": 0.267538644470868,
+      "recall@1": 0.5,
+      "recall@3": 0.5,
+      "recall@5": 0.6,
+      "recall@10": 0.8,
+      "recall@5_ci95": [
+        0.3126695474501864,
+        0.8318224187964902
+      ],
+      "mrr@10": 0.5517857142857143,
+      "recall@3000chars": 0.5,
+      "mean_top5_chars": 4996.7,
+      "median_latency_ms": 5.3756660054204985,
+      "raw": [
+        {
+          "id": "d01",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 11.919583004782908,
+          "top_chunks": [
+            "dns-pod-service:12",
+            "dns-pod-service:14",
+            "dns-pod-service:13",
+            "dns-pod-service:9",
+            "dns-pod-service:11"
+          ]
+        },
+        {
+          "id": "d02",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 7.321582990698516,
+          "top_chunks": [
+            "job:10",
+            "job:9",
+            "job:23",
+            "job:0",
+            "job:51"
+          ]
+        },
+        {
+          "id": "d03",
+          "kind": "lookup",
+          "completion_rank": 7,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 7.036250011879019,
+          "top_chunks": [
+            "horizontal-pod-autoscale:10",
+            "horizontal-pod-autoscale:11",
+            "horizontal-pod-autoscale:26",
+            "horizontal-pod-autoscale:17",
+            "horizontal-pod-autoscale:16"
+          ]
+        },
+        {
+          "id": "d04",
+          "kind": "lookup",
+          "completion_rank": 14,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 6.397291988832876,
+          "top_chunks": [
+            "storage-classes:0",
+            "storage-classes:1",
+            "dynamic-provisioning:2",
+            "dynamic-provisioning:1",
+            "persistent-volumes:41"
+          ]
+        },
+        {
+          "id": "d05",
+          "kind": "lookup",
+          "completion_rank": 14,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 5.2250409935368225,
+          "top_chunks": [
+            "replicaset:0",
+            "replicaset:1",
+            "replicaset:7",
+            "replicaset:17",
+            "deployment:58"
+          ]
+        },
+        {
+          "id": "d06",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 4.688458007876761,
+          "top_chunks": [
+            "probes:11",
+            "probes:0",
+            "probes:12",
+            "probes:8",
+            "probes:1"
+          ]
+        },
+        {
+          "id": "d07",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4967,
+          "latency_ms": 5.061458999989554,
+          "top_chunks": [
+            "ephemeral-containers:2",
+            "ephemeral-containers:0",
+            "ephemeral-containers:1",
+            "init-containers:1",
+            "ephemeral-containers:3"
+          ]
+        },
+        {
+          "id": "d08",
+          "kind": "lookup",
+          "completion_rank": 8,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 4.748958002892323,
+          "top_chunks": [
+            "volume-snapshots:5",
+            "persistent-volumes:15",
+            "persistent-volumes:4",
+            "statefulset:22",
+            "persistent-volumes:30"
+          ]
+        },
+        {
+          "id": "d09",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.338332994142547,
+          "top_chunks": [
+            "pod-priority-preemption:3",
+            "pod-priority-preemption:20",
+            "pod-priority-preemption:23",
+            "pod-priority-preemption:4",
+            "pod-priority-preemption:5"
+          ]
+        },
+        {
+          "id": "d10",
+          "kind": "lookup",
+          "completion_rank": 4,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 5.3756660054204985,
+          "top_chunks": [
+            "taint-and-toleration:6",
+            "taint-and-toleration:9",
+            "taint-and-toleration:7",
+            "taint-and-toleration:2",
+            "taint-and-toleration:4"
+          ]
+        }
+      ]
+    },
+    {
+      "split": "dev",
+      "chunking": "fixed",
+      "retrieval": "bm25",
+      "n": 10,
+      "chunks": 841,
+      "truncated_chunk_rate": 0.267538644470868,
+      "recall@1": 0.6,
+      "recall@3": 0.7,
+      "recall@5": 0.7,
+      "recall@10": 0.9,
+      "recall@5_ci95": [
+        0.39677321997956516,
+        0.892210712513788
+      ],
+      "mrr@10": 0.6767857142857143,
+      "recall@3000chars": 0.7,
+      "mean_top5_chars": 4955.5,
+      "median_latency_ms": 5.272458991385065,
+      "raw": [
+        {
+          "id": "d01",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 8.589374992880039,
+          "top_chunks": [
+            "dns-pod-service:12",
+            "dns-pod-service:14",
+            "dns-pod-service:13",
+            "dns-pod-service:1",
+            "dns-pod-service:0"
+          ]
+        },
+        {
+          "id": "d02",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 7.56316700426396,
+          "top_chunks": [
+            "job:10",
+            "job:11",
+            "job:63",
+            "job:62",
+            "cron-jobs:10"
+          ]
+        },
+        {
+          "id": "d03",
+          "kind": "lookup",
+          "completion_rank": 14,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 7.766583003103733,
+          "top_chunks": [
+            "horizontal-pod-autoscale:32",
+            "horizontal-pod-autoscale:11",
+            "horizontal-pod-autoscale:16",
+            "horizontal-pod-autoscale:17",
+            "horizontal-pod-autoscale:12"
+          ]
+        },
+        {
+          "id": "d04",
+          "kind": "lookup",
+          "completion_rank": 8,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 5.246791988611221,
+          "top_chunks": [
+            "dynamic-provisioning:0",
+            "dynamic-provisioning:1",
+            "storage-classes:0",
+            "storage-classes:1",
+            "storage-classes:14"
+          ]
+        },
+        {
+          "id": "d05",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.272458991385065,
+          "top_chunks": [
+            "replicaset:9",
+            "deployment:5",
+            "deployment:6",
+            "replicaset:0",
+            "replicaset:12"
+          ]
+        },
+        {
+          "id": "d06",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 4.71095900866203,
+          "top_chunks": [
+            "probes:0",
+            "probes:11",
+            "pod-lifecycle:40",
+            "probes:4",
+            "probes:18"
+          ]
+        },
+        {
+          "id": "d07",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4967,
+          "latency_ms": 5.199999999604188,
+          "top_chunks": [
+            "ephemeral-containers:2",
+            "ephemeral-containers:3",
+            "ephemeral-containers:1",
+            "ephemeral-containers:0",
+            "ingress:24"
+          ]
+        },
+        {
+          "id": "d08",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4588,
+          "latency_ms": 4.721999997855164,
+          "top_chunks": [
+            "storage-classes:8",
+            "persistent-volumes:48",
+            "persistent-volumes:37",
+            "persistent-volumes:4",
+            "storage-classes:22"
+          ]
+        },
+        {
+          "id": "d09",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.168625008082017,
+          "top_chunks": [
+            "pod-priority-preemption:3",
+            "pod-priority-preemption:2",
+            "pod-priority-preemption:1",
+            "pod-priority-preemption:5",
+            "pod-priority-preemption:6"
+          ]
+        },
+        {
+          "id": "d10",
+          "kind": "lookup",
+          "completion_rank": 7,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 5.306624996592291,
+          "top_chunks": [
+            "taint-and-toleration:8",
+            "taint-and-toleration:16",
+            "taint-and-toleration:9",
+            "taint-and-toleration:6",
+            "taint-and-toleration:1"
+          ]
+        }
+      ]
+    },
+    {
+      "split": "dev",
+      "chunking": "fixed",
+      "retrieval": "hybrid",
+      "n": 10,
+      "chunks": 841,
+      "truncated_chunk_rate": 0.267538644470868,
+      "recall@1": 0.4,
+      "recall@3": 0.6,
+      "recall@5": 0.7,
+      "recall@10": 1.0,
+      "recall@5_ci95": [
+        0.39677321997956516,
+        0.892210712513788
+      ],
+      "mrr@10": 0.5591666666666667,
+      "recall@3000chars": 0.6,
+      "mean_top5_chars": 4996.7,
+      "median_latency_ms": 5.178416991839185,
+      "raw": [
+        {
+          "id": "d01",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 8.611917000962421,
+          "top_chunks": [
+            "dns-pod-service:12",
+            "dns-pod-service:14",
+            "dns-pod-service:13",
+            "dns-pod-service:1",
+            "dns-pod-service:11"
+          ]
+        },
+        {
+          "id": "d02",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 7.44204199872911,
+          "top_chunks": [
+            "job:10",
+            "job:63",
+            "job:23",
+            "job:11",
+            "job:9"
+          ]
+        },
+        {
+          "id": "d03",
+          "kind": "lookup",
+          "completion_rank": 10,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 5.178416991839185,
+          "top_chunks": [
+            "horizontal-pod-autoscale:11",
+            "horizontal-pod-autoscale:32",
+            "horizontal-pod-autoscale:16",
+            "horizontal-pod-autoscale:17",
+            "horizontal-pod-autoscale:26"
+          ]
+        },
+        {
+          "id": "d04",
+          "kind": "lookup",
+          "completion_rank": 8,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 5.15599999926053,
+          "top_chunks": [
+            "storage-classes:0",
+            "storage-classes:1",
+            "dynamic-provisioning:1",
+            "dynamic-provisioning:2",
+            "dynamic-provisioning:0"
+          ]
+        },
+        {
+          "id": "d05",
+          "kind": "lookup",
+          "completion_rank": 6,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 5.202375003136694,
+          "top_chunks": [
+            "replicaset:0",
+            "deployment:6",
+            "replicaset:1",
+            "deployment:5",
+            "replicaset:12"
+          ]
+        },
+        {
+          "id": "d06",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 4.809584002941847,
+          "top_chunks": [
+            "probes:0",
+            "probes:11",
+            "pod-lifecycle:40",
+            "probes:19",
+            "pod-lifecycle:41"
+          ]
+        },
+        {
+          "id": "d07",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4967,
+          "latency_ms": 5.076250003185123,
+          "top_chunks": [
+            "ephemeral-containers:2",
+            "ephemeral-containers:0",
+            "ephemeral-containers:1",
+            "ephemeral-containers:3",
+            "ephemeral-volumes:1"
+          ]
+        },
+        {
+          "id": "d08",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 4.936000012094155,
+          "top_chunks": [
+            "persistent-volumes:4",
+            "storage-classes:8",
+            "persistent-volumes:48",
+            "persistent-volumes:15",
+            "ephemeral-volumes:7"
+          ]
+        },
+        {
+          "id": "d09",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.018916999688372,
+          "top_chunks": [
+            "pod-priority-preemption:3",
+            "pod-priority-preemption:2",
+            "pod-priority-preemption:20",
+            "pod-priority-preemption:5",
+            "pod-priority-preemption:4"
+          ]
+        },
+        {
+          "id": "d10",
+          "kind": "lookup",
+          "completion_rank": 5,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 5.23974999669008,
+          "top_chunks": [
+            "taint-and-toleration:6",
+            "taint-and-toleration:9",
+            "taint-and-toleration:8",
+            "taint-and-toleration:7",
+            "taint-and-toleration:2"
+          ]
+        }
+      ]
+    },
+    {
+      "split": "dev",
+      "chunking": "structured",
+      "retrieval": "dense",
+      "n": 10,
+      "chunks": 1176,
+      "truncated_chunk_rate": 0.055272108843537414,
+      "recall@1": 0.4,
+      "recall@3": 0.8,
+      "recall@5": 0.9,
+      "recall@10": 1.0,
+      "recall@5_ci95": [
+        0.5958436145024278,
+        0.9821242504842788
+      ],
+      "mrr@10": 0.6183333333333334,
+      "recall@3000chars": 0.9,
+      "mean_top5_chars": 2994.3,
+      "median_latency_ms": 5.407916993135586,
+      "raw": [
+        {
+          "id": "d01",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3643,
+          "latency_ms": 8.608083007857203,
+          "top_chunks": [
+            "dns-pod-service:17",
+            "dns-pod-service:19",
+            "dns-pod-service:16",
+            "dns-pod-service:18",
+            "dns-pod-service:1"
+          ]
+        },
+        {
+          "id": "d02",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3153,
+          "latency_ms": 6.159750002552755,
+          "top_chunks": [
+            "job:20",
+            "job:88",
+            "job:17",
+            "job:21",
+            "job:25"
+          ]
+        },
+        {
+          "id": "d03",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 2885,
+          "latency_ms": 6.267290998948738,
+          "top_chunks": [
+            "horizontal-pod-autoscale:11",
+            "horizontal-pod-autoscale:34",
+            "horizontal-pod-autoscale:12",
+            "horizontal-pod-autoscale:28",
+            "horizontal-pod-autoscale:35"
+          ]
+        },
+        {
+          "id": "d04",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2829,
+          "latency_ms": 5.5884159955894575,
+          "top_chunks": [
+            "storage-classes:15",
+            "storage-classes:1",
+            "persistent-volumes:61",
+            "persistent-volumes:37",
+            "dynamic-provisioning:1"
+          ]
+        },
+        {
+          "id": "d05",
+          "kind": "lookup",
+          "completion_rank": 4,
+          "hit_in_budget": true,
+          "top5_chars": 2396,
+          "latency_ms": 5.360583003493957,
+          "top_chunks": [
+            "replicaset:0",
+            "replicaset:1",
+            "deployment:15",
+            "replicaset:14",
+            "replicaset:3"
+          ]
+        },
+        {
+          "id": "d06",
+          "kind": "lookup",
+          "completion_rank": 3,
+          "hit_in_budget": true,
+          "top5_chars": 2417,
+          "latency_ms": 5.020625001634471,
+          "top_chunks": [
+            "probes:7",
+            "probes:17",
+            "probes:16",
+            "pod-lifecycle:53",
+            "probes:0"
+          ]
+        },
+        {
+          "id": "d07",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 2852,
+          "latency_ms": 5.269750006846152,
+          "top_chunks": [
+            "ephemeral-containers:1",
+            "ephemeral-containers:2",
+            "ephemeral-containers:0",
+            "ephemeral-containers:5",
+            "ephemeral-containers:3"
+          ]
+        },
+        {
+          "id": "d08",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 3502,
+          "latency_ms": 4.99600000330247,
+          "top_chunks": [
+            "persistent-volumes:73",
+            "storage-classes:11",
+            "persistent-volumes:7",
+            "statefulset:42",
+            "ephemeral-volumes:8"
+          ]
+        },
+        {
+          "id": "d09",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2852,
+          "latency_ms": 5.407916993135586,
+          "top_chunks": [
+            "pod-priority-preemption:4",
+            "pod-priority-preemption:30",
+            "pod-priority-preemption:1",
+            "pod-priority-preemption:3",
+            "pod-priority-preemption:8"
+          ]
+        },
+        {
+          "id": "d10",
+          "kind": "lookup",
+          "completion_rank": 10,
+          "hit_in_budget": false,
+          "top5_chars": 3414,
+          "latency_ms": 5.306791004841216,
+          "top_chunks": [
+            "taint-and-toleration:8",
+            "taint-and-toleration:10",
+            "taint-and-toleration:0",
+            "assign-pod-node:43",
+            "taint-and-toleration:7"
+          ]
+        }
+      ]
+    },
+    {
+      "split": "dev",
+      "chunking": "structured",
+      "retrieval": "bm25",
+      "n": 10,
+      "chunks": 1176,
+      "truncated_chunk_rate": 0.055272108843537414,
+      "recall@1": 0.6,
+      "recall@3": 0.8,
+      "recall@5": 0.9,
+      "recall@10": 1.0,
+      "recall@5_ci95": [
+        0.5958436145024278,
+        0.9821242504842788
+      ],
+      "mrr@10": 0.736111111111111,
+      "recall@3000chars": 0.9,
+      "mean_top5_chars": 3587.0,
+      "median_latency_ms": 5.449584001326002,
+      "raw": [
+        {
+          "id": "d01",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3153,
+          "latency_ms": 8.620207998319529,
+          "top_chunks": [
+            "dns-pod-service:19",
+            "dns-pod-service:17",
+            "dns-pod-service:16",
+            "dns-pod-service:0",
+            "dns-pod-service:18"
+          ]
+        },
+        {
+          "id": "d02",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3670,
+          "latency_ms": 7.492332995752804,
+          "top_chunks": [
+            "job:19",
+            "job:86",
+            "job:87",
+            "job:36",
+            "cron-jobs:17"
+          ]
+        },
+        {
+          "id": "d03",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4243,
+          "latency_ms": 6.179458010592498,
+          "top_chunks": [
+            "horizontal-pod-autoscale:34",
+            "horizontal-pod-autoscale:43",
+            "horizontal-pod-autoscale:20",
+            "horizontal-pod-autoscale:13",
+            "horizontal-pod-autoscale:23"
+          ]
+        },
+        {
+          "id": "d04",
+          "kind": "lookup",
+          "completion_rank": 4,
+          "hit_in_budget": true,
+          "top5_chars": 3466,
+          "latency_ms": 5.227832996752113,
+          "top_chunks": [
+            "dynamic-provisioning:1",
+            "dynamic-provisioning:2",
+            "storage-classes:1",
+            "storage-classes:15",
+            "storage-classes:21"
+          ]
+        },
+        {
+          "id": "d05",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3838,
+          "latency_ms": 5.449584001326002,
+          "top_chunks": [
+            "replicaset:14",
+            "deployment:7",
+            "replicaset:1",
+            "deployment:45",
+            "replicaset:20"
+          ]
+        },
+        {
+          "id": "d06",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 3727,
+          "latency_ms": 5.018292009481229,
+          "top_chunks": [
+            "probes:0",
+            "probes:16",
+            "pod-lifecycle:53",
+            "probes:8",
+            "probes:28"
+          ]
+        },
+        {
+          "id": "d07",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 3839,
+          "latency_ms": 5.228207999607548,
+          "top_chunks": [
+            "ephemeral-containers:5",
+            "ephemeral-containers:2",
+            "ephemeral-containers:4",
+            "ephemeral-containers:1",
+            "ingress:31"
+          ]
+        },
+        {
+          "id": "d08",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2607,
+          "latency_ms": 4.9660840013530105,
+          "top_chunks": [
+            "storage-classes:11",
+            "persistent-volumes:73",
+            "persistent-volumes:55",
+            "storage-classes:33",
+            "persistent-volumes:7"
+          ]
+        },
+        {
+          "id": "d09",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2821,
+          "latency_ms": 5.094459003885277,
+          "top_chunks": [
+            "pod-priority-preemption:4",
+            "pod-priority-preemption:3",
+            "pod-priority-preemption:2",
+            "pod-priority-preemption:5",
+            "pod-priority-preemption:8"
+          ]
+        },
+        {
+          "id": "d10",
+          "kind": "lookup",
+          "completion_rank": 9,
+          "hit_in_budget": false,
+          "top5_chars": 4506,
+          "latency_ms": 5.555833005928434,
+          "top_chunks": [
+            "taint-and-toleration:6",
+            "taint-and-toleration:9",
+            "taint-and-toleration:20",
+            "taint-and-toleration:3",
+            "taint-and-toleration:10"
+          ]
+        }
+      ]
+    },
+    {
+      "split": "dev",
+      "chunking": "structured",
+      "retrieval": "hybrid",
+      "n": 10,
+      "chunks": 1176,
+      "truncated_chunk_rate": 0.055272108843537414,
+      "recall@1": 0.8,
+      "recall@3": 0.9,
+      "recall@5": 0.9,
+      "recall@10": 1.0,
+      "recall@5_ci95": [
+        0.5958436145024278,
+        0.9821242504842788
+      ],
+      "mrr@10": 0.861111111111111,
+      "recall@3000chars": 0.9,
+      "mean_top5_chars": 3278.3,
+      "median_latency_ms": 5.608874998870306,
+      "raw": [
+        {
+          "id": "d01",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3643,
+          "latency_ms": 8.63645799108781,
+          "top_chunks": [
+            "dns-pod-service:17",
+            "dns-pod-service:19",
+            "dns-pod-service:16",
+            "dns-pod-service:18",
+            "dns-pod-service:1"
+          ]
+        },
+        {
+          "id": "d02",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2968,
+          "latency_ms": 7.742415997199714,
+          "top_chunks": [
+            "job:20",
+            "job:87",
+            "job:36",
+            "job:88",
+            "job:21"
+          ]
+        },
+        {
+          "id": "d03",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3812,
+          "latency_ms": 6.180583004606888,
+          "top_chunks": [
+            "horizontal-pod-autoscale:34",
+            "horizontal-pod-autoscale:12",
+            "horizontal-pod-autoscale:23",
+            "horizontal-pod-autoscale:11",
+            "horizontal-pod-autoscale:20"
+          ]
+        },
+        {
+          "id": "d04",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3293,
+          "latency_ms": 5.835583011503331,
+          "top_chunks": [
+            "storage-classes:15",
+            "storage-classes:1",
+            "dynamic-provisioning:1",
+            "storage-classes:2",
+            "persistent-volumes:61"
+          ]
+        },
+        {
+          "id": "d05",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3525,
+          "latency_ms": 5.608874998870306,
+          "top_chunks": [
+            "replicaset:14",
+            "replicaset:1",
+            "deployment:7",
+            "replicaset:20",
+            "replicaset:3"
+          ]
+        },
+        {
+          "id": "d06",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2310,
+          "latency_ms": 5.020166005124338,
+          "top_chunks": [
+            "probes:16",
+            "probes:0",
+            "pod-lifecycle:53",
+            "probes:1",
+            "probes:7"
+          ]
+        },
+        {
+          "id": "d07",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3194,
+          "latency_ms": 5.35937499080319,
+          "top_chunks": [
+            "ephemeral-containers:2",
+            "ephemeral-containers:1",
+            "ephemeral-containers:5",
+            "ephemeral-containers:4",
+            "ephemeral-containers:3"
+          ]
+        },
+        {
+          "id": "d08",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 3097,
+          "latency_ms": 4.945915992720984,
+          "top_chunks": [
+            "persistent-volumes:73",
+            "storage-classes:11",
+            "persistent-volumes:7",
+            "ephemeral-volumes:8",
+            "persistent-volumes:55"
+          ]
+        },
+        {
+          "id": "d09",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3390,
+          "latency_ms": 5.372291998355649,
+          "top_chunks": [
+            "pod-priority-preemption:4",
+            "pod-priority-preemption:3",
+            "pod-priority-preemption:8",
+            "pod-priority-preemption:30",
+            "pod-priority-preemption:6"
+          ]
+        },
+        {
+          "id": "d10",
+          "kind": "lookup",
+          "completion_rank": 9,
+          "hit_in_budget": false,
+          "top5_chars": 3551,
+          "latency_ms": 5.359249989851378,
+          "top_chunks": [
+            "taint-and-toleration:10",
+            "taint-and-toleration:8",
+            "taint-and-toleration:9",
+            "taint-and-toleration:7",
+            "taint-and-toleration:6"
+          ]
+        }
+      ]
+    },
+    {
+      "split": "dev",
+      "chunking": "contextual",
+      "retrieval": "dense",
+      "n": 10,
+      "chunks": 1176,
+      "truncated_chunk_rate": 0.07908163265306123,
+      "recall@1": 0.5,
+      "recall@3": 0.7,
+      "recall@5": 0.8,
+      "recall@10": 0.9,
+      "recall@5_ci95": [
+        0.49015684672072335,
+        0.9433190520193067
+      ],
+      "mrr@10": 0.62,
+      "recall@3000chars": 0.9,
+      "mean_top5_chars": 2748.5,
+      "median_latency_ms": 5.643917000270449,
+      "raw": [
+        {
+          "id": "d01",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2675,
+          "latency_ms": 8.590792000177316,
+          "top_chunks": [
+            "dns-pod-service:17",
+            "dns-pod-service:19",
+            "dns-pod-service:18",
+            "dns-pod-service:16",
+            "dns-pod-service:7"
+          ]
+        },
+        {
+          "id": "d02",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3044,
+          "latency_ms": 7.6074579992564395,
+          "top_chunks": [
+            "job:20",
+            "job:88",
+            "job:17",
+            "job:18",
+            "job:21"
+          ]
+        },
+        {
+          "id": "d03",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 2761,
+          "latency_ms": 6.510999999591149,
+          "top_chunks": [
+            "horizontal-pod-autoscale:11",
+            "horizontal-pod-autoscale:34",
+            "horizontal-pod-autoscale:28",
+            "horizontal-pod-autoscale:14",
+            "horizontal-pod-autoscale:21"
+          ]
+        },
+        {
+          "id": "d04",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3105,
+          "latency_ms": 5.643917000270449,
+          "top_chunks": [
+            "storage-classes:15",
+            "storage-classes:1",
+            "dynamic-provisioning:1",
+            "storage-classes:0",
+            "persistent-volumes:61"
+          ]
+        },
+        {
+          "id": "d05",
+          "kind": "lookup",
+          "completion_rank": 3,
+          "hit_in_budget": true,
+          "top5_chars": 2396,
+          "latency_ms": 5.703167000319809,
+          "top_chunks": [
+            "replicaset:0",
+            "replicaset:1",
+            "replicaset:14",
+            "deployment:15",
+            "replicaset:3"
+          ]
+        },
+        {
+          "id": "d06",
+          "kind": "lookup",
+          "completion_rank": 6,
+          "hit_in_budget": true,
+          "top5_chars": 1483,
+          "latency_ms": 5.200667001190595,
+          "top_chunks": [
+            "probes:7",
+            "probes:22",
+            "probes:17",
+            "pod-lifecycle:53",
+            "probes:0"
+          ]
+        },
+        {
+          "id": "d07",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3340,
+          "latency_ms": 5.434666993096471,
+          "top_chunks": [
+            "ephemeral-containers:2",
+            "ephemeral-containers:1",
+            "ephemeral-containers:0",
+            "ephemeral-containers:4",
+            "ephemeral-containers:5"
+          ]
+        },
+        {
+          "id": "d08",
+          "kind": "lookup",
+          "completion_rank": 5,
+          "hit_in_budget": true,
+          "top5_chars": 2492,
+          "latency_ms": 5.141624991665594,
+          "top_chunks": [
+            "persistent-volumes:73",
+            "volume-snapshots:10",
+            "persistent-volumes:8",
+            "persistent-volumes:7",
+            "storage-classes:11"
+          ]
+        },
+        {
+          "id": "d09",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2852,
+          "latency_ms": 5.508917005499825,
+          "top_chunks": [
+            "pod-priority-preemption:4",
+            "pod-priority-preemption:3",
+            "pod-priority-preemption:1",
+            "pod-priority-preemption:30",
+            "pod-priority-preemption:8"
+          ]
+        },
+        {
+          "id": "d10",
+          "kind": "lookup",
+          "completion_rank": 11,
+          "hit_in_budget": false,
+          "top5_chars": 3337,
+          "latency_ms": 5.372790998080745,
+          "top_chunks": [
+            "taint-and-toleration:8",
+            "taint-and-toleration:10",
+            "taint-and-toleration:7",
+            "taint-and-toleration:3",
+            "taint-and-toleration:0"
+          ]
+        }
+      ]
+    },
+    {
+      "split": "dev",
+      "chunking": "contextual",
+      "retrieval": "bm25",
+      "n": 10,
+      "chunks": 1176,
+      "truncated_chunk_rate": 0.07908163265306123,
+      "recall@1": 0.6,
+      "recall@3": 0.8,
+      "recall@5": 0.9,
+      "recall@10": 1.0,
+      "recall@5_ci95": [
+        0.5958436145024278,
+        0.9821242504842788
+      ],
+      "mrr@10": 0.736111111111111,
+      "recall@3000chars": 0.9,
+      "mean_top5_chars": 3587.0,
+      "median_latency_ms": 5.542166996747255,
+      "raw": [
+        {
+          "id": "d01",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3153,
+          "latency_ms": 8.650042000226676,
+          "top_chunks": [
+            "dns-pod-service:17",
+            "dns-pod-service:19",
+            "dns-pod-service:18",
+            "dns-pod-service:16",
+            "dns-pod-service:0"
+          ]
+        },
+        {
+          "id": "d02",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3670,
+          "latency_ms": 7.65174999833107,
+          "top_chunks": [
+            "job:19",
+            "job:86",
+            "job:87",
+            "job:36",
+            "cron-jobs:17"
+          ]
+        },
+        {
+          "id": "d03",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4243,
+          "latency_ms": 7.707208002102561,
+          "top_chunks": [
+            "horizontal-pod-autoscale:34",
+            "horizontal-pod-autoscale:43",
+            "horizontal-pod-autoscale:20",
+            "horizontal-pod-autoscale:13",
+            "horizontal-pod-autoscale:23"
+          ]
+        },
+        {
+          "id": "d04",
+          "kind": "lookup",
+          "completion_rank": 4,
+          "hit_in_budget": true,
+          "top5_chars": 3466,
+          "latency_ms": 5.303291996824555,
+          "top_chunks": [
+            "dynamic-provisioning:1",
+            "dynamic-provisioning:2",
+            "storage-classes:1",
+            "storage-classes:15",
+            "storage-classes:21"
+          ]
+        },
+        {
+          "id": "d05",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3838,
+          "latency_ms": 5.571541012614034,
+          "top_chunks": [
+            "replicaset:14",
+            "deployment:7",
+            "replicaset:1",
+            "deployment:45",
+            "replicaset:20"
+          ]
+        },
+        {
+          "id": "d06",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 3727,
+          "latency_ms": 4.999791999580339,
+          "top_chunks": [
+            "probes:0",
+            "probes:16",
+            "pod-lifecycle:53",
+            "probes:8",
+            "probes:28"
+          ]
+        },
+        {
+          "id": "d07",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 3839,
+          "latency_ms": 5.542166996747255,
+          "top_chunks": [
+            "ephemeral-containers:5",
+            "ephemeral-containers:2",
+            "ephemeral-containers:1",
+            "ephemeral-containers:4",
+            "ingress:31"
+          ]
+        },
+        {
+          "id": "d08",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2607,
+          "latency_ms": 4.942792002111673,
+          "top_chunks": [
+            "storage-classes:11",
+            "persistent-volumes:73",
+            "persistent-volumes:55",
+            "persistent-volumes:7",
+            "storage-classes:33"
+          ]
+        },
+        {
+          "id": "d09",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2821,
+          "latency_ms": 5.171833006897941,
+          "top_chunks": [
+            "pod-priority-preemption:4",
+            "pod-priority-preemption:3",
+            "pod-priority-preemption:2",
+            "pod-priority-preemption:5",
+            "pod-priority-preemption:8"
+          ]
+        },
+        {
+          "id": "d10",
+          "kind": "lookup",
+          "completion_rank": 9,
+          "hit_in_budget": false,
+          "top5_chars": 4506,
+          "latency_ms": 5.098875000840053,
+          "top_chunks": [
+            "taint-and-toleration:6",
+            "taint-and-toleration:9",
+            "taint-and-toleration:20",
+            "taint-and-toleration:3",
+            "taint-and-toleration:10"
+          ]
+        }
+      ]
+    },
+    {
+      "split": "dev",
+      "chunking": "contextual",
+      "retrieval": "hybrid",
+      "n": 10,
+      "chunks": 1176,
+      "truncated_chunk_rate": 0.07908163265306123,
+      "recall@1": 0.6,
+      "recall@3": 0.9,
+      "recall@5": 0.9,
+      "recall@10": 1.0,
+      "recall@5_ci95": [
+        0.5958436145024278,
+        0.9821242504842788
+      ],
+      "mrr@10": 0.7476190476190476,
+      "recall@3000chars": 0.9,
+      "mean_top5_chars": 3137.7,
+      "median_latency_ms": 5.714041995815933,
+      "raw": [
+        {
+          "id": "d01",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3643,
+          "latency_ms": 8.31104199460242,
+          "top_chunks": [
+            "dns-pod-service:17",
+            "dns-pod-service:19",
+            "dns-pod-service:18",
+            "dns-pod-service:16",
+            "dns-pod-service:1"
+          ]
+        },
+        {
+          "id": "d02",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2901,
+          "latency_ms": 7.4766250036191195,
+          "top_chunks": [
+            "job:20",
+            "job:87",
+            "job:88",
+            "job:36",
+            "job:86"
+          ]
+        },
+        {
+          "id": "d03",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4289,
+          "latency_ms": 7.954665998113342,
+          "top_chunks": [
+            "horizontal-pod-autoscale:34",
+            "horizontal-pod-autoscale:23",
+            "horizontal-pod-autoscale:20",
+            "horizontal-pod-autoscale:13",
+            "horizontal-pod-autoscale:11"
+          ]
+        },
+        {
+          "id": "d04",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 3462,
+          "latency_ms": 6.3340829947264865,
+          "top_chunks": [
+            "dynamic-provisioning:1",
+            "storage-classes:15",
+            "storage-classes:1",
+            "dynamic-provisioning:2",
+            "storage-classes:2"
+          ]
+        },
+        {
+          "id": "d05",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2517,
+          "latency_ms": 5.714041995815933,
+          "top_chunks": [
+            "replicaset:14",
+            "replicaset:1",
+            "replicaset:3",
+            "replicaset:18",
+            "replicaset:19"
+          ]
+        },
+        {
+          "id": "d06",
+          "kind": "lookup",
+          "completion_rank": 3,
+          "hit_in_budget": true,
+          "top5_chars": 2878,
+          "latency_ms": 5.116583008202724,
+          "top_chunks": [
+            "probes:0",
+            "pod-lifecycle:53",
+            "probes:16",
+            "probes:7",
+            "probes:8"
+          ]
+        },
+        {
+          "id": "d07",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3340,
+          "latency_ms": 5.343791999621317,
+          "top_chunks": [
+            "ephemeral-containers:2",
+            "ephemeral-containers:1",
+            "ephemeral-containers:5",
+            "ephemeral-containers:4",
+            "ephemeral-containers:0"
+          ]
+        },
+        {
+          "id": "d08",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 2492,
+          "latency_ms": 5.029166000895202,
+          "top_chunks": [
+            "persistent-volumes:73",
+            "storage-classes:11",
+            "persistent-volumes:7",
+            "persistent-volumes:8",
+            "volume-snapshots:10"
+          ]
+        },
+        {
+          "id": "d09",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2351,
+          "latency_ms": 5.363874995964579,
+          "top_chunks": [
+            "pod-priority-preemption:4",
+            "pod-priority-preemption:3",
+            "pod-priority-preemption:8",
+            "pod-priority-preemption:5",
+            "pod-priority-preemption:7"
+          ]
+        },
+        {
+          "id": "d10",
+          "kind": "lookup",
+          "completion_rank": 7,
+          "hit_in_budget": false,
+          "top5_chars": 3504,
+          "latency_ms": 5.078832997241989,
+          "top_chunks": [
+            "taint-and-toleration:10",
+            "taint-and-toleration:6",
+            "taint-and-toleration:8",
+            "taint-and-toleration:3",
+            "taint-and-toleration:7"
+          ]
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "chunking": "fixed",
+      "retrieval": "dense",
+      "n": 30,
+      "chunks": 841,
+      "truncated_chunk_rate": 0.267538644470868,
+      "recall@1": 0.4,
+      "recall@3": 0.7333333333333333,
+      "recall@5": 0.8,
+      "recall@10": 0.9666666666666667,
+      "recall@5_ci95": [
+        0.6269395261897256,
+        0.9049502189759876
+      ],
+      "mrr@10": 0.5794708994708995,
+      "recall@3000chars": 0.7333333333333333,
+      "mean_top5_chars": 4811.533333333334,
+      "median_latency_ms": 5.519458005437627,
+      "raw": [
+        {
+          "id": "t01",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4218,
+          "latency_ms": 8.805667006527074,
+          "top_chunks": [
+            "cron-jobs:1",
+            "cron-jobs:0",
+            "cron-jobs:12",
+            "cron-jobs:14",
+            "cron-jobs:13"
+          ]
+        },
+        {
+          "id": "t02",
+          "kind": "paraphrase",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 7.482750006602146,
+          "top_chunks": [
+            "cron-jobs:13",
+            "cron-jobs:6",
+            "cron-jobs:11",
+            "cron-jobs:12",
+            "cron-jobs:7"
+          ]
+        },
+        {
+          "id": "t03",
+          "kind": "lookup",
+          "completion_rank": 9,
+          "hit_in_budget": false,
+          "top5_chars": 4742,
+          "latency_ms": 7.683957999688573,
+          "top_chunks": [
+            "endpoint-slices:9",
+            "endpoint-slices:3",
+            "endpoint-slices:7",
+            "endpoint-slices:4",
+            "endpoint-slices:5"
+          ]
+        },
+        {
+          "id": "t04",
+          "kind": "lookup",
+          "completion_rank": 3,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 7.515541001339443,
+          "top_chunks": [
+            "horizontal-pod-autoscale:8",
+            "horizontal-pod-autoscale:24",
+            "horizontal-pod-autoscale:2",
+            "horizontal-pod-autoscale:26",
+            "horizontal-pod-autoscale:1"
+          ]
+        },
+        {
+          "id": "t05",
+          "kind": "paraphrase",
+          "completion_rank": 9,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 5.1842920074705034,
+          "top_chunks": [
+            "deployment:36",
+            "horizontal-pod-autoscale:14",
+            "horizontal-pod-autoscale:24",
+            "horizontal-pod-autoscale:25",
+            "horizontal-pod-autoscale:23"
+          ]
+        },
+        {
+          "id": "t06",
+          "kind": "lookup",
+          "completion_rank": 7,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 5.869333996088244,
+          "top_chunks": [
+            "statefulset:16",
+            "deployment:60",
+            "deployment:59",
+            "deployment:63",
+            "deployment:16"
+          ]
+        },
+        {
+          "id": "t07",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.753166013164446,
+          "top_chunks": [
+            "node-pressure-eviction:12",
+            "node-pressure-eviction:27",
+            "node-pressure-eviction:13",
+            "node-pressure-eviction:24",
+            "pod-qos:6"
+          ]
+        },
+        {
+          "id": "t08",
+          "kind": "lookup",
+          "completion_rank": 3,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.319042000337504,
+          "top_chunks": [
+            "cron-jobs:12",
+            "job:41",
+            "job:24",
+            "job:42",
+            "cron-jobs:11"
+          ]
+        },
+        {
+          "id": "t09",
+          "kind": "paraphrase",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4179,
+          "latency_ms": 5.528832989512011,
+          "top_chunks": [
+            "persistent-volumes:6",
+            "pod-lifecycle:6",
+            "api-eviction:4",
+            "disruptions:13",
+            "disruptions:14"
+          ]
+        },
+        {
+          "id": "t10",
+          "kind": "lookup",
+          "completion_rank": 5,
+          "hit_in_budget": false,
+          "top5_chars": 4568,
+          "latency_ms": 5.533040995942429,
+          "top_chunks": [
+            "persistent-volumes:43",
+            "storage-classes:3",
+            "persistent-volumes:39",
+            "persistent-volumes:53",
+            "storage-classes:2"
+          ]
+        },
+        {
+          "id": "t11",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.53808399126865,
+          "top_chunks": [
+            "taint-and-toleration:16",
+            "taint-and-toleration:15",
+            "taint-and-toleration:6",
+            "disruptions:14",
+            "statefulset:16"
+          ]
+        },
+        {
+          "id": "t12",
+          "kind": "lookup",
+          "completion_rank": 3,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 6.3268749945564196,
+          "top_chunks": [
+            "pod-priority-preemption:2",
+            "pod-priority-preemption:3",
+            "pod-priority-preemption:1",
+            "pod-priority-preemption:6",
+            "pod-priority-preemption:20"
+          ]
+        },
+        {
+          "id": "t13",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.457457999000326,
+          "top_chunks": [
+            "pod-priority-preemption:20",
+            "pod-priority-preemption:3",
+            "pod-priority-preemption:2",
+            "pod-priority-preemption:4",
+            "pod-priority-preemption:6"
+          ]
+        },
+        {
+          "id": "t14",
+          "kind": "paraphrase",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 4188,
+          "latency_ms": 5.469709009048529,
+          "top_chunks": [
+            "dynamic-provisioning:5",
+            "storage-classes:8",
+            "ephemeral-volumes:7",
+            "persistent-volumes:32",
+            "persistent-volumes:29"
+          ]
+        },
+        {
+          "id": "t15",
+          "kind": "paraphrase",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4179,
+          "latency_ms": 5.45487500494346,
+          "top_chunks": [
+            "statefulset:17",
+            "deployment:23",
+            "deployment:21",
+            "deployment:42",
+            "api-eviction:4"
+          ]
+        },
+        {
+          "id": "t16",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.2172499999869615,
+          "top_chunks": [
+            "secret:1",
+            "secret:0",
+            "secret:22",
+            "secret:23",
+            "secret:8"
+          ]
+        },
+        {
+          "id": "t17",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4738,
+          "latency_ms": 5.943583004409447,
+          "top_chunks": [
+            "secret:21",
+            "secret:0",
+            "secret:31",
+            "secret:20",
+            "secret:30"
+          ]
+        },
+        {
+          "id": "t18",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.490124996867962,
+          "top_chunks": [
+            "sidecar-containers:4",
+            "sidecar-containers:2",
+            "sidecar-containers:6",
+            "pod-lifecycle:21",
+            "init-containers:3"
+          ]
+        },
+        {
+          "id": "t19",
+          "kind": "lookup",
+          "completion_rank": 13,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 5.273292001220398,
+          "top_chunks": [
+            "probes:2",
+            "probes:4",
+            "pod-lifecycle:42",
+            "probes:1",
+            "probes:5"
+          ]
+        },
+        {
+          "id": "t20",
+          "kind": "lookup",
+          "completion_rank": 3,
+          "hit_in_budget": true,
+          "top5_chars": 4773,
+          "latency_ms": 5.319999996572733,
+          "top_chunks": [
+            "api-eviction:2",
+            "api-eviction:0",
+            "api-eviction:1",
+            "api-eviction:3",
+            "pod-priority-preemption:24"
+          ]
+        },
+        {
+          "id": "t21",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 4.982749989721924,
+          "top_chunks": [
+            "job:46",
+            "ttlafterfinished:0",
+            "ttlafterfinished:1",
+            "job:38",
+            "job:45"
+          ]
+        },
+        {
+          "id": "t22",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.553875002078712,
+          "top_chunks": [
+            "dns-pod-service:12",
+            "dns-pod-service:14",
+            "dns-pod-service:11",
+            "dns-pod-service:9",
+            "dns-pod-service:4"
+          ]
+        },
+        {
+          "id": "t23",
+          "kind": "lookup",
+          "completion_rank": 5,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 6.338083010632545,
+          "top_chunks": [
+            "deployment:63",
+            "pod-lifecycle:44",
+            "job:43",
+            "job:30",
+            "pod-lifecycle:7"
+          ]
+        },
+        {
+          "id": "t24",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.519458005437627,
+          "top_chunks": [
+            "probes:4",
+            "probes:12",
+            "pod-lifecycle:24",
+            "statefulset:16",
+            "job:25"
+          ]
+        },
+        {
+          "id": "t25",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 4.97900000482332,
+          "top_chunks": [
+            "probes:11",
+            "probes:1",
+            "pod-lifecycle:42",
+            "probes:20",
+            "probes:12"
+          ]
+        },
+        {
+          "id": "t26",
+          "kind": "lookup",
+          "completion_rank": 7,
+          "hit_in_budget": false,
+          "top5_chars": 4218,
+          "latency_ms": 5.200458996114321,
+          "top_chunks": [
+            "cron-jobs:12",
+            "cron-jobs:13",
+            "cron-jobs:11",
+            "cron-jobs:7",
+            "cron-jobs:14"
+          ]
+        },
+        {
+          "id": "t27",
+          "kind": "lookup",
+          "completion_rank": 7,
+          "hit_in_budget": false,
+          "top5_chars": 4946,
+          "latency_ms": 5.18141700013075,
+          "top_chunks": [
+            "network-policies:13",
+            "network-policies:1",
+            "network-policies:12",
+            "network-policies:11",
+            "network-policies:23"
+          ]
+        },
+        {
+          "id": "t28",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.4000829986762255,
+          "top_chunks": [
+            "storage-classes:6",
+            "dynamic-provisioning:3",
+            "dynamic-provisioning:0",
+            "persistent-volumes:8",
+            "storage-classes:0"
+          ]
+        },
+        {
+          "id": "t29",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4645,
+          "latency_ms": 5.578500000410713,
+          "top_chunks": [
+            "pod-qos:1",
+            "pod-qos:11",
+            "pod-priority-preemption:24",
+            "node-pressure-eviction:19",
+            "pod-qos:3"
+          ]
+        },
+        {
+          "id": "t30",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4952,
+          "latency_ms": 5.2330409962451085,
+          "top_chunks": [
+            "configmap:1",
+            "configmap:0",
+            "configmap:5",
+            "configmap:2",
+            "configmap:12"
+          ]
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "chunking": "fixed",
+      "retrieval": "bm25",
+      "n": 30,
+      "chunks": 841,
+      "truncated_chunk_rate": 0.267538644470868,
+      "recall@1": 0.4,
+      "recall@3": 0.7,
+      "recall@5": 0.9333333333333333,
+      "recall@10": 0.9666666666666667,
+      "recall@5_ci95": [
+        0.7867618227892791,
+        0.9815233646723066
+      ],
+      "mrr@10": 0.5883333333333333,
+      "recall@3000chars": 0.7,
+      "mean_top5_chars": 4909.0,
+      "median_latency_ms": 5.316459006280638,
+      "raw": [
+        {
+          "id": "t01",
+          "kind": "lookup",
+          "completion_rank": 4,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 8.1053749890998,
+          "top_chunks": [
+            "cron-jobs:0",
+            "cron-jobs:11",
+            "cron-jobs:12",
+            "cron-jobs:1",
+            "cron-jobs:6"
+          ]
+        },
+        {
+          "id": "t02",
+          "kind": "paraphrase",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 7.300249999389052,
+          "top_chunks": [
+            "cron-jobs:6",
+            "cron-jobs:13",
+            "cron-jobs:12",
+            "cron-jobs:4",
+            "cron-jobs:11"
+          ]
+        },
+        {
+          "id": "t03",
+          "kind": "lookup",
+          "completion_rank": 3,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 6.0837909986730665,
+          "top_chunks": [
+            "endpoint-slices:8",
+            "service:13",
+            "endpoint-slices:1",
+            "service:12",
+            "endpoint-slices:7"
+          ]
+        },
+        {
+          "id": "t04",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.571708010393195,
+          "top_chunks": [
+            "horizontal-pod-autoscale:2",
+            "horizontal-pod-autoscale:20",
+            "horizontal-pod-autoscale:8",
+            "horizontal-pod-autoscale:11",
+            "deployment:55"
+          ]
+        },
+        {
+          "id": "t05",
+          "kind": "paraphrase",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.307250001351349,
+          "top_chunks": [
+            "horizontal-pod-autoscale:31",
+            "horizontal-pod-autoscale:11",
+            "service:3",
+            "disruptions:4",
+            "horizontal-pod-autoscale:15"
+          ]
+        },
+        {
+          "id": "t06",
+          "kind": "lookup",
+          "completion_rank": 6,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 5.792374999145977,
+          "top_chunks": [
+            "deployment:60",
+            "deployment:59",
+            "deployment:58",
+            "statefulset:16",
+            "deployment:16"
+          ]
+        },
+        {
+          "id": "t07",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.89899999613408,
+          "top_chunks": [
+            "node-pressure-eviction:12",
+            "node-pressure-eviction:13",
+            "node-pressure-eviction:10",
+            "node-pressure-eviction:14",
+            "node-pressure-eviction:27"
+          ]
+        },
+        {
+          "id": "t08",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.24891700479202,
+          "top_chunks": [
+            "job:25",
+            "job:24",
+            "job:33",
+            "job:26",
+            "job:31"
+          ]
+        },
+        {
+          "id": "t09",
+          "kind": "paraphrase",
+          "completion_rank": 5,
+          "hit_in_budget": false,
+          "top5_chars": 4179,
+          "latency_ms": 5.214292003074661,
+          "top_chunks": [
+            "api-eviction:3",
+            "endpoint-slices:2",
+            "api-eviction:4",
+            "persistent-volumes:43",
+            "persistent-volumes:6"
+          ]
+        },
+        {
+          "id": "t10",
+          "kind": "lookup",
+          "completion_rank": 3,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.269874993246049,
+          "top_chunks": [
+            "persistent-volumes:0",
+            "persistent-volumes:2",
+            "storage-classes:2",
+            "persistent-volumes:52",
+            "storage-classes:10"
+          ]
+        },
+        {
+          "id": "t11",
+          "kind": "lookup",
+          "completion_rank": 3,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.252832997939549,
+          "top_chunks": [
+            "taint-and-toleration:6",
+            "taint-and-toleration:15",
+            "taint-and-toleration:16",
+            "taint-and-toleration:13",
+            "daemonset:6"
+          ]
+        },
+        {
+          "id": "t12",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.08925000031013,
+          "top_chunks": [
+            "pod-priority-preemption:5",
+            "pod-priority-preemption:1",
+            "pod-priority-preemption:3",
+            "pod-priority-preemption:2",
+            "pod-priority-preemption:6"
+          ]
+        },
+        {
+          "id": "t13",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.437375002657063,
+          "top_chunks": [
+            "pod-priority-preemption:2",
+            "pod-priority-preemption:3",
+            "pod-priority-preemption:5",
+            "pod-priority-preemption:4",
+            "pod-priority-preemption:6"
+          ]
+        },
+        {
+          "id": "t14",
+          "kind": "paraphrase",
+          "completion_rank": null,
+          "hit_in_budget": false,
+          "top5_chars": 3756,
+          "latency_ms": 5.615959002170712,
+          "top_chunks": [
+            "dynamic-provisioning:4",
+            "storage-classes:0",
+            "dynamic-provisioning:5",
+            "persistent-volumes:53",
+            "storage-classes:10"
+          ]
+        },
+        {
+          "id": "t15",
+          "kind": "paraphrase",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.3370420064311475,
+          "top_chunks": [
+            "statefulset:17",
+            "statefulset:1",
+            "deployment:21",
+            "statefulset:13",
+            "statefulset:16"
+          ]
+        },
+        {
+          "id": "t16",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4738,
+          "latency_ms": 5.209417009609751,
+          "top_chunks": [
+            "secret:0",
+            "secret:1",
+            "secret:27",
+            "secret:31",
+            "secret:23"
+          ]
+        },
+        {
+          "id": "t17",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 4.8283329961122945,
+          "top_chunks": [
+            "secret:21",
+            "secret:20",
+            "storage-classes:20",
+            "secret:29",
+            "pod-lifecycle:29"
+          ]
+        },
+        {
+          "id": "t18",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.261166996206157,
+          "top_chunks": [
+            "sidecar-containers:7",
+            "sidecar-containers:2",
+            "manage-resources-containers:7",
+            "init-containers:14",
+            "pod-lifecycle:28"
+          ]
+        },
+        {
+          "id": "t19",
+          "kind": "lookup",
+          "completion_rank": 4,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 5.19583399000112,
+          "top_chunks": [
+            "probes:1",
+            "pod-lifecycle:42",
+            "probes:0",
+            "ephemeral-containers:1",
+            "pod-lifecycle:41"
+          ]
+        },
+        {
+          "id": "t20",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4773,
+          "latency_ms": 5.316459006280638,
+          "top_chunks": [
+            "api-eviction:1",
+            "disruptions:7",
+            "api-eviction:2",
+            "node-pressure-eviction:0",
+            "pod-priority-preemption:24"
+          ]
+        },
+        {
+          "id": "t21",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 4.831166006624699,
+          "top_chunks": [
+            "job:46",
+            "ttlafterfinished:0",
+            "ttlafterfinished:2",
+            "ttlafterfinished:1",
+            "job:45"
+          ]
+        },
+        {
+          "id": "t22",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.451916003949009,
+          "top_chunks": [
+            "dns-pod-service:12",
+            "dns-pod-service:11",
+            "dns-pod-service:10",
+            "dns-pod-service:13",
+            "dns-pod-service:14"
+          ]
+        },
+        {
+          "id": "t23",
+          "kind": "lookup",
+          "completion_rank": 5,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 5.829499990795739,
+          "top_chunks": [
+            "node-pressure-eviction:12",
+            "pod-lifecycle:44",
+            "pod-priority-preemption:11",
+            "node-pressure-eviction:11",
+            "pod-priority-preemption:21"
+          ]
+        },
+        {
+          "id": "t24",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.641333002131432,
+          "top_chunks": [
+            "probes:12",
+            "probes:4",
+            "probes:5",
+            "probes:10",
+            "probes:11"
+          ]
+        },
+        {
+          "id": "t25",
+          "kind": "lookup",
+          "completion_rank": 4,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 5.303624988300726,
+          "top_chunks": [
+            "probes:20",
+            "pod-lifecycle:42",
+            "probes:1",
+            "probes:11",
+            "probes:4"
+          ]
+        },
+        {
+          "id": "t26",
+          "kind": "lookup",
+          "completion_rank": 3,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.101083006593399,
+          "top_chunks": [
+            "cron-jobs:7",
+            "cron-jobs:12",
+            "cron-jobs:8",
+            "cron-jobs:11",
+            "cron-jobs:5"
+          ]
+        },
+        {
+          "id": "t27",
+          "kind": "lookup",
+          "completion_rank": 4,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 5.211374998907559,
+          "top_chunks": [
+            "network-policies:13",
+            "network-policies:12",
+            "network-policies:11",
+            "network-policies:10",
+            "network-policies:1"
+          ]
+        },
+        {
+          "id": "t28",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.293541005812585,
+          "top_chunks": [
+            "persistent-volumes:9",
+            "storage-classes:0",
+            "storage-classes:6",
+            "persistent-volumes:11",
+            "persistent-volumes:40"
+          ]
+        },
+        {
+          "id": "t29",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4872,
+          "latency_ms": 5.574707989580929,
+          "top_chunks": [
+            "pod-qos:1",
+            "pod-qos:3",
+            "pod-qos:0",
+            "node-pressure-eviction:19",
+            "pod-qos:11"
+          ]
+        },
+        {
+          "id": "t30",
+          "kind": "lookup",
+          "completion_rank": 4,
+          "hit_in_budget": false,
+          "top5_chars": 4952,
+          "latency_ms": 5.525042011868209,
+          "top_chunks": [
+            "configmap:5",
+            "configmap:6",
+            "configmap:0",
+            "configmap:1",
+            "configmap:12"
+          ]
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "chunking": "fixed",
+      "retrieval": "hybrid",
+      "n": 30,
+      "chunks": 841,
+      "truncated_chunk_rate": 0.267538644470868,
+      "recall@1": 0.5333333333333333,
+      "recall@3": 0.7333333333333333,
+      "recall@5": 0.8666666666666667,
+      "recall@10": 1.0,
+      "recall@5_ci95": [
+        0.7031831605558306,
+        0.9469043057578189
+      ],
+      "mrr@10": 0.6785185185185185,
+      "recall@3000chars": 0.7333333333333333,
+      "mean_top5_chars": 4915.966666666666,
+      "median_latency_ms": 5.2964999922551215,
+      "raw": [
+        {
+          "id": "t01",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 8.094792006886564,
+          "top_chunks": [
+            "cron-jobs:0",
+            "cron-jobs:1",
+            "cron-jobs:12",
+            "cron-jobs:11",
+            "cron-jobs:6"
+          ]
+        },
+        {
+          "id": "t02",
+          "kind": "paraphrase",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 7.298334006918594,
+          "top_chunks": [
+            "cron-jobs:6",
+            "cron-jobs:13",
+            "cron-jobs:12",
+            "cron-jobs:11",
+            "cron-jobs:4"
+          ]
+        },
+        {
+          "id": "t03",
+          "kind": "lookup",
+          "completion_rank": 6,
+          "hit_in_budget": false,
+          "top5_chars": 4742,
+          "latency_ms": 6.242083996767178,
+          "top_chunks": [
+            "endpoint-slices:8",
+            "service:13",
+            "endpoint-slices:7",
+            "endpoint-slices:3",
+            "endpoint-slices:9"
+          ]
+        },
+        {
+          "id": "t04",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 6.329290990834124,
+          "top_chunks": [
+            "horizontal-pod-autoscale:2",
+            "horizontal-pod-autoscale:8",
+            "horizontal-pod-autoscale:0",
+            "horizontal-pod-autoscale:11",
+            "horizontal-pod-autoscale:1"
+          ]
+        },
+        {
+          "id": "t05",
+          "kind": "paraphrase",
+          "completion_rank": 5,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 5.296291987178847,
+          "top_chunks": [
+            "horizontal-pod-autoscale:25",
+            "horizontal-pod-autoscale:15",
+            "horizontal-pod-autoscale:31",
+            "horizontal-pod-autoscale:24",
+            "horizontal-pod-autoscale:11"
+          ]
+        },
+        {
+          "id": "t06",
+          "kind": "lookup",
+          "completion_rank": 6,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 5.799916994874366,
+          "top_chunks": [
+            "deployment:60",
+            "statefulset:16",
+            "deployment:59",
+            "deployment:58",
+            "deployment:16"
+          ]
+        },
+        {
+          "id": "t07",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.765291993157007,
+          "top_chunks": [
+            "node-pressure-eviction:12",
+            "node-pressure-eviction:13",
+            "node-pressure-eviction:27",
+            "node-pressure-eviction:23",
+            "node-pressure-eviction:24"
+          ]
+        },
+        {
+          "id": "t08",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.141208006534725,
+          "top_chunks": [
+            "job:24",
+            "job:25",
+            "cron-jobs:12",
+            "job:27",
+            "job:26"
+          ]
+        },
+        {
+          "id": "t09",
+          "kind": "paraphrase",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4179,
+          "latency_ms": 5.2964999922551215,
+          "top_chunks": [
+            "persistent-volumes:6",
+            "api-eviction:4",
+            "api-eviction:3",
+            "pod-lifecycle:6",
+            "statefulset:25"
+          ]
+        },
+        {
+          "id": "t10",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.4423749970737845,
+          "top_chunks": [
+            "storage-classes:2",
+            "persistent-volumes:52",
+            "persistent-volumes:2",
+            "persistent-volumes:43",
+            "persistent-volumes:40"
+          ]
+        },
+        {
+          "id": "t11",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.428042000858113,
+          "top_chunks": [
+            "taint-and-toleration:6",
+            "taint-and-toleration:16",
+            "taint-and-toleration:15",
+            "taint-and-toleration:12",
+            "taint-and-toleration:3"
+          ]
+        },
+        {
+          "id": "t12",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.3020000050310045,
+          "top_chunks": [
+            "pod-priority-preemption:2",
+            "pod-priority-preemption:1",
+            "pod-priority-preemption:3",
+            "pod-priority-preemption:5",
+            "pod-priority-preemption:6"
+          ]
+        },
+        {
+          "id": "t13",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.247624998446554,
+          "top_chunks": [
+            "pod-priority-preemption:2",
+            "pod-priority-preemption:3",
+            "pod-priority-preemption:4",
+            "pod-priority-preemption:5",
+            "pod-priority-preemption:6"
+          ]
+        },
+        {
+          "id": "t14",
+          "kind": "paraphrase",
+          "completion_rank": 9,
+          "hit_in_budget": false,
+          "top5_chars": 4188,
+          "latency_ms": 5.507540990947746,
+          "top_chunks": [
+            "dynamic-provisioning:5",
+            "storage-classes:10",
+            "persistent-volumes:32",
+            "dynamic-provisioning:1",
+            "ephemeral-volumes:5"
+          ]
+        },
+        {
+          "id": "t15",
+          "kind": "paraphrase",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.275000003166497,
+          "top_chunks": [
+            "statefulset:17",
+            "deployment:21",
+            "statefulset:13",
+            "statefulset:20",
+            "statefulset:14"
+          ]
+        },
+        {
+          "id": "t16",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.228792011621408,
+          "top_chunks": [
+            "secret:0",
+            "secret:1",
+            "secret:23",
+            "secret:27",
+            "secret:8"
+          ]
+        },
+        {
+          "id": "t17",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 4.890041993348859,
+          "top_chunks": [
+            "secret:21",
+            "secret:20",
+            "secret:29",
+            "secret:8",
+            "manage-resources-containers:7"
+          ]
+        },
+        {
+          "id": "t18",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.3227500029606745,
+          "top_chunks": [
+            "sidecar-containers:2",
+            "sidecar-containers:6",
+            "sidecar-containers:4",
+            "sidecar-containers:7",
+            "pod-lifecycle:28"
+          ]
+        },
+        {
+          "id": "t19",
+          "kind": "lookup",
+          "completion_rank": 9,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 5.250834001344629,
+          "top_chunks": [
+            "probes:1",
+            "pod-lifecycle:42",
+            "probes:4",
+            "probes:2",
+            "probes:0"
+          ]
+        },
+        {
+          "id": "t20",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4773,
+          "latency_ms": 5.274540992104448,
+          "top_chunks": [
+            "api-eviction:1",
+            "api-eviction:2",
+            "disruptions:7",
+            "pod-priority-preemption:24",
+            "node-pressure-eviction:0"
+          ]
+        },
+        {
+          "id": "t21",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 4.842791007831693,
+          "top_chunks": [
+            "job:46",
+            "ttlafterfinished:0",
+            "ttlafterfinished:1",
+            "job:45",
+            "ttlafterfinished:2"
+          ]
+        },
+        {
+          "id": "t22",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.511291004950181,
+          "top_chunks": [
+            "dns-pod-service:12",
+            "dns-pod-service:11",
+            "dns-pod-service:14",
+            "dns-pod-service:13",
+            "dns-pod-service:10"
+          ]
+        },
+        {
+          "id": "t23",
+          "kind": "lookup",
+          "completion_rank": 5,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 5.3408329986268654,
+          "top_chunks": [
+            "pod-lifecycle:44",
+            "pod-priority-preemption:11",
+            "node-pressure-eviction:12",
+            "job:43",
+            "pod-priority-preemption:21"
+          ]
+        },
+        {
+          "id": "t24",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.289541004458442,
+          "top_chunks": [
+            "probes:4",
+            "probes:12",
+            "job:29",
+            "pod-lifecycle:0",
+            "probes:5"
+          ]
+        },
+        {
+          "id": "t25",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.029374995501712,
+          "top_chunks": [
+            "probes:11",
+            "probes:20",
+            "pod-lifecycle:42",
+            "probes:1",
+            "probes:7"
+          ]
+        },
+        {
+          "id": "t26",
+          "kind": "lookup",
+          "completion_rank": 5,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 5.084375006845221,
+          "top_chunks": [
+            "cron-jobs:12",
+            "cron-jobs:7",
+            "cron-jobs:11",
+            "cron-jobs:13",
+            "cron-jobs:8"
+          ]
+        },
+        {
+          "id": "t27",
+          "kind": "lookup",
+          "completion_rank": 5,
+          "hit_in_budget": false,
+          "top5_chars": 5000,
+          "latency_ms": 5.111750011565164,
+          "top_chunks": [
+            "network-policies:13",
+            "network-policies:12",
+            "network-policies:1",
+            "network-policies:11",
+            "network-policies:10"
+          ]
+        },
+        {
+          "id": "t28",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 5000,
+          "latency_ms": 5.220291001023725,
+          "top_chunks": [
+            "storage-classes:6",
+            "storage-classes:0",
+            "dynamic-provisioning:3",
+            "persistent-volumes:9",
+            "persistent-volumes:2"
+          ]
+        },
+        {
+          "id": "t29",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4645,
+          "latency_ms": 5.473291996167973,
+          "top_chunks": [
+            "pod-qos:1",
+            "pod-qos:3",
+            "pod-qos:11",
+            "node-pressure-eviction:19",
+            "pod-priority-preemption:24"
+          ]
+        },
+        {
+          "id": "t30",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 4952,
+          "latency_ms": 5.242083003395237,
+          "top_chunks": [
+            "configmap:5",
+            "configmap:1",
+            "configmap:0",
+            "configmap:2",
+            "configmap:12"
+          ]
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "chunking": "structured",
+      "retrieval": "dense",
+      "n": 30,
+      "chunks": 1176,
+      "truncated_chunk_rate": 0.055272108843537414,
+      "recall@1": 0.6,
+      "recall@3": 0.7,
+      "recall@5": 0.7666666666666667,
+      "recall@10": 0.9333333333333333,
+      "recall@5_ci95": [
+        0.5907132766967574,
+        0.8820776078949878
+      ],
+      "mrr@10": 0.6811375661375662,
+      "recall@3000chars": 0.7,
+      "mean_top5_chars": 3305.8333333333335,
+      "median_latency_ms": 5.493874996318482,
+      "raw": [
+        {
+          "id": "t01",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2119,
+          "latency_ms": 8.302290996653028,
+          "top_chunks": [
+            "cron-jobs:1",
+            "cron-jobs:14",
+            "cron-jobs:21",
+            "cron-jobs:18",
+            "cron-jobs:0"
+          ]
+        },
+        {
+          "id": "t02",
+          "kind": "paraphrase",
+          "completion_rank": 5,
+          "hit_in_budget": false,
+          "top5_chars": 3786,
+          "latency_ms": 7.332374996622093,
+          "top_chunks": [
+            "cron-jobs:18",
+            "cron-jobs:20",
+            "cron-jobs:11",
+            "cron-jobs:16",
+            "cron-jobs:10"
+          ]
+        },
+        {
+          "id": "t03",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2408,
+          "latency_ms": 7.144542003516108,
+          "top_chunks": [
+            "endpoint-slices:2",
+            "endpoint-slices:9",
+            "endpoint-slices:16",
+            "endpoint-slices:13",
+            "endpoint-slices:3"
+          ]
+        },
+        {
+          "id": "t04",
+          "kind": "lookup",
+          "completion_rank": null,
+          "hit_in_budget": false,
+          "top5_chars": 4173,
+          "latency_ms": 6.914165991474874,
+          "top_chunks": [
+            "horizontal-pod-autoscale:9",
+            "horizontal-pod-autoscale:13",
+            "horizontal-pod-autoscale:4",
+            "horizontal-pod-autoscale:31",
+            "horizontal-pod-autoscale:1"
+          ]
+        },
+        {
+          "id": "t05",
+          "kind": "paraphrase",
+          "completion_rank": 9,
+          "hit_in_budget": false,
+          "top5_chars": 3626,
+          "latency_ms": 5.433416998130269,
+          "top_chunks": [
+            "horizontal-pod-autoscale:18",
+            "deployment:45",
+            "horizontal-pod-autoscale:33",
+            "horizontal-pod-autoscale:31",
+            "deployment:21"
+          ]
+        },
+        {
+          "id": "t06",
+          "kind": "lookup",
+          "completion_rank": 9,
+          "hit_in_budget": false,
+          "top5_chars": 3144,
+          "latency_ms": 6.0061669937567785,
+          "top_chunks": [
+            "statefulset:28",
+            "deployment:75",
+            "deployment:74",
+            "deployment:15",
+            "deployment:73"
+          ]
+        },
+        {
+          "id": "t07",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4045,
+          "latency_ms": 5.813916999613866,
+          "top_chunks": [
+            "node-pressure-eviction:17",
+            "node-pressure-eviction:38",
+            "node-pressure-eviction:8",
+            "node-pressure-eviction:47",
+            "pod-qos:11"
+          ]
+        },
+        {
+          "id": "t08",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3955,
+          "latency_ms": 5.744374997448176,
+          "top_chunks": [
+            "job:38",
+            "job:58",
+            "cron-jobs:12",
+            "cron-jobs:18",
+            "cron-jobs:19"
+          ]
+        },
+        {
+          "id": "t09",
+          "kind": "paraphrase",
+          "completion_rank": 7,
+          "hit_in_budget": false,
+          "top5_chars": 3762,
+          "latency_ms": 5.613707995507866,
+          "top_chunks": [
+            "disruptions:16",
+            "manage-resources-containers:52",
+            "pod-lifecycle:9",
+            "persistent-volumes:64",
+            "disruptions:15"
+          ]
+        },
+        {
+          "id": "t10",
+          "kind": "lookup",
+          "completion_rank": 7,
+          "hit_in_budget": false,
+          "top5_chars": 2797,
+          "latency_ms": 5.409500008681789,
+          "top_chunks": [
+            "persistent-volumes:60",
+            "storage-classes:1",
+            "persistent-volumes:63",
+            "persistent-volumes:61",
+            "storage-classes:4"
+          ]
+        },
+        {
+          "id": "t11",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3852,
+          "latency_ms": 5.3265409951563925,
+          "top_chunks": [
+            "taint-and-toleration:20",
+            "taint-and-toleration:6",
+            "disruptions:16",
+            "pod-lifecycle:0",
+            "node-pressure-eviction:43"
+          ]
+        },
+        {
+          "id": "t12",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3183,
+          "latency_ms": 5.2852919907309115,
+          "top_chunks": [
+            "pod-priority-preemption:2",
+            "pod-priority-preemption:3",
+            "pod-priority-preemption:4",
+            "pod-priority-preemption:0",
+            "pod-priority-preemption:8"
+          ]
+        },
+        {
+          "id": "t13",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2852,
+          "latency_ms": 5.222833002335392,
+          "top_chunks": [
+            "pod-priority-preemption:3",
+            "pod-priority-preemption:30",
+            "pod-priority-preemption:4",
+            "pod-priority-preemption:8",
+            "pod-priority-preemption:1"
+          ]
+        },
+        {
+          "id": "t14",
+          "kind": "paraphrase",
+          "completion_rank": 7,
+          "hit_in_budget": false,
+          "top5_chars": 2918,
+          "latency_ms": 5.435375001979992,
+          "top_chunks": [
+            "dynamic-provisioning:6",
+            "storage-classes:11",
+            "ephemeral-volumes:8",
+            "ephemeral-volumes:5",
+            "manage-resources-containers:26"
+          ]
+        },
+        {
+          "id": "t15",
+          "kind": "paraphrase",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3599,
+          "latency_ms": 5.493874996318482,
+          "top_chunks": [
+            "statefulset:29",
+            "deployment:27",
+            "statefulset:30",
+            "deployment:33",
+            "deployment:26"
+          ]
+        },
+        {
+          "id": "t16",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3969,
+          "latency_ms": 5.490416995598935,
+          "top_chunks": [
+            "secret:1",
+            "secret:43",
+            "secret:31",
+            "secret:0",
+            "secret:19"
+          ]
+        },
+        {
+          "id": "t17",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 1810,
+          "latency_ms": 4.942917003063485,
+          "top_chunks": [
+            "secret:29",
+            "secret:0",
+            "secret:26",
+            "secret:8",
+            "secret:45"
+          ]
+        },
+        {
+          "id": "t18",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3274,
+          "latency_ms": 5.325000005541369,
+          "top_chunks": [
+            "sidecar-containers:4",
+            "pod-lifecycle:26",
+            "sidecar-containers:1",
+            "sidecar-containers:9",
+            "sidecar-containers:3"
+          ]
+        },
+        {
+          "id": "t19",
+          "kind": "lookup",
+          "completion_rank": 11,
+          "hit_in_budget": false,
+          "top5_chars": 3286,
+          "latency_ms": 5.134874998475425,
+          "top_chunks": [
+            "probes:3",
+            "probes:8",
+            "pod-lifecycle:55",
+            "probes:9",
+            "probes:4"
+          ]
+        },
+        {
+          "id": "t20",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3886,
+          "latency_ms": 5.485500005306676,
+          "top_chunks": [
+            "api-eviction:2",
+            "api-eviction:0",
+            "api-eviction:3",
+            "api-eviction:4",
+            "disruptions:15"
+          ]
+        },
+        {
+          "id": "t21",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 3243,
+          "latency_ms": 5.133416998432949,
+          "top_chunks": [
+            "job:64",
+            "ttlafterfinished:1",
+            "cron-jobs:9",
+            "job:55",
+            "job:62"
+          ]
+        },
+        {
+          "id": "t22",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3427,
+          "latency_ms": 5.708833996322937,
+          "top_chunks": [
+            "dns-pod-service:17",
+            "dns-pod-service:16",
+            "dns-pod-service:3",
+            "dns-pod-service:19",
+            "dns-pod-service:14"
+          ]
+        },
+        {
+          "id": "t23",
+          "kind": "lookup",
+          "completion_rank": 3,
+          "hit_in_budget": true,
+          "top5_chars": 3806,
+          "latency_ms": 5.734582999139093,
+          "top_chunks": [
+            "pod-priority-preemption:18",
+            "pod-lifecycle:58",
+            "pod-lifecycle:9",
+            "api-eviction:3",
+            "node-pressure-eviction:16"
+          ]
+        },
+        {
+          "id": "t24",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4572,
+          "latency_ms": 5.600499993306585,
+          "top_chunks": [
+            "probes:18",
+            "job:35",
+            "job:45",
+            "pod-lifecycle:36",
+            "job:38"
+          ]
+        },
+        {
+          "id": "t25",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3322,
+          "latency_ms": 5.0836669979617,
+          "top_chunks": [
+            "probes:17",
+            "probes:16",
+            "probes:29",
+            "deployment:79",
+            "probes:12"
+          ]
+        },
+        {
+          "id": "t26",
+          "kind": "lookup",
+          "completion_rank": 4,
+          "hit_in_budget": false,
+          "top5_chars": 3025,
+          "latency_ms": 5.385166994528845,
+          "top_chunks": [
+            "cron-jobs:18",
+            "cron-jobs:19",
+            "cron-jobs:20",
+            "cron-jobs:12",
+            "cron-jobs:14"
+          ]
+        },
+        {
+          "id": "t27",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 2250,
+          "latency_ms": 5.297541007166728,
+          "top_chunks": [
+            "network-policies:32",
+            "network-policies:14",
+            "network-policies:2",
+            "network-policies:1",
+            "network-policies:23"
+          ]
+        },
+        {
+          "id": "t28",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2784,
+          "latency_ms": 5.714790997444652,
+          "top_chunks": [
+            "storage-classes:8",
+            "storage-classes:1",
+            "dynamic-provisioning:1",
+            "persistent-volumes:13",
+            "persistent-volumes:15"
+          ]
+        },
+        {
+          "id": "t29",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3688,
+          "latency_ms": 6.066791989724152,
+          "top_chunks": [
+            "pod-qos:1",
+            "pod-qos:16",
+            "node-pressure-eviction:31",
+            "pod-priority-preemption:34",
+            "pod-qos:0"
+          ]
+        },
+        {
+          "id": "t30",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2614,
+          "latency_ms": 5.941875002463348,
+          "top_chunks": [
+            "configmap:1",
+            "configmap:0",
+            "configmap:2",
+            "configmap:6",
+            "configmap:10"
+          ]
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "chunking": "structured",
+      "retrieval": "bm25",
+      "n": 30,
+      "chunks": 1176,
+      "truncated_chunk_rate": 0.055272108843537414,
+      "recall@1": 0.6333333333333333,
+      "recall@3": 0.8,
+      "recall@5": 0.8333333333333334,
+      "recall@10": 0.9333333333333333,
+      "recall@5_ci95": [
+        0.6643529481431982,
+        0.9266356575964831
+      ],
+      "mrr@10": 0.7205555555555556,
+      "recall@3000chars": 0.8,
+      "mean_top5_chars": 3423.4,
+      "median_latency_ms": 5.3602500120177865,
+      "raw": [
+        {
+          "id": "t01",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3106,
+          "latency_ms": 8.13699999707751,
+          "top_chunks": [
+            "cron-jobs:1",
+            "cron-jobs:18",
+            "cron-jobs:0",
+            "job:32",
+            "cron-jobs:11"
+          ]
+        },
+        {
+          "id": "t02",
+          "kind": "paraphrase",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3902,
+          "latency_ms": 7.414292005705647,
+          "top_chunks": [
+            "cron-jobs:10",
+            "cron-jobs:8",
+            "cron-jobs:20",
+            "cron-jobs:16",
+            "cron-jobs:19"
+          ]
+        },
+        {
+          "id": "t03",
+          "kind": "lookup",
+          "completion_rank": 3,
+          "hit_in_budget": true,
+          "top5_chars": 3382,
+          "latency_ms": 7.298124997760169,
+          "top_chunks": [
+            "endpoint-slices:15",
+            "service:15",
+            "endpoint-slices:2",
+            "service:17",
+            "endpoint-slices:14"
+          ]
+        },
+        {
+          "id": "t04",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4123,
+          "latency_ms": 7.256166994920932,
+          "top_chunks": [
+            "horizontal-pod-autoscale:2",
+            "horizontal-pod-autoscale:1",
+            "horizontal-pod-autoscale:13",
+            "horizontal-pod-autoscale:9",
+            "horizontal-pod-autoscale:41"
+          ]
+        },
+        {
+          "id": "t05",
+          "kind": "paraphrase",
+          "completion_rank": null,
+          "hit_in_budget": false,
+          "top5_chars": 3975,
+          "latency_ms": 5.101833012304269,
+          "top_chunks": [
+            "topology-spread-constraints:1",
+            "horizontal-pod-autoscale:42",
+            "horizontal-pod-autoscale:19",
+            "disruptions:5",
+            "pod-lifecycle:15"
+          ]
+        },
+        {
+          "id": "t06",
+          "kind": "lookup",
+          "completion_rank": 8,
+          "hit_in_budget": false,
+          "top5_chars": 4053,
+          "latency_ms": 5.568458000198007,
+          "top_chunks": [
+            "deployment:75",
+            "deployment:74",
+            "statefulset:28",
+            "horizontal-pod-autoscale:19",
+            "deployment:38"
+          ]
+        },
+        {
+          "id": "t07",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4279,
+          "latency_ms": 5.582792000495829,
+          "top_chunks": [
+            "node-pressure-eviction:17",
+            "node-pressure-eviction:14",
+            "node-pressure-eviction:38",
+            "node-pressure-eviction:42",
+            "node-pressure-eviction:18"
+          ]
+        },
+        {
+          "id": "t08",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3612,
+          "latency_ms": 4.971415997715667,
+          "top_chunks": [
+            "job:38",
+            "job:48",
+            "job:39",
+            "job:46",
+            "job:40"
+          ]
+        },
+        {
+          "id": "t09",
+          "kind": "paraphrase",
+          "completion_rank": 8,
+          "hit_in_budget": false,
+          "top5_chars": 3522,
+          "latency_ms": 5.097583998576738,
+          "top_chunks": [
+            "endpoint-slices:6",
+            "api-eviction:4",
+            "statefulset:47",
+            "ephemeral-volumes:9",
+            "persistent-volumes:11"
+          ]
+        },
+        {
+          "id": "t10",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3580,
+          "latency_ms": 5.440917011583224,
+          "top_chunks": [
+            "storage-classes:2",
+            "persistent-volumes:6",
+            "persistent-volumes:81",
+            "persistent-volumes:1",
+            "persistent-volumes:0"
+          ]
+        },
+        {
+          "id": "t11",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3799,
+          "latency_ms": 5.688290999387391,
+          "top_chunks": [
+            "taint-and-toleration:20",
+            "taint-and-toleration:6",
+            "taint-and-toleration:7",
+            "daemonset:10",
+            "taint-and-toleration:21"
+          ]
+        },
+        {
+          "id": "t12",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2821,
+          "latency_ms": 5.362416006391868,
+          "top_chunks": [
+            "pod-priority-preemption:2",
+            "pod-priority-preemption:4",
+            "pod-priority-preemption:5",
+            "pod-priority-preemption:3",
+            "pod-priority-preemption:8"
+          ]
+        },
+        {
+          "id": "t13",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2883,
+          "latency_ms": 5.348750011762604,
+          "top_chunks": [
+            "pod-priority-preemption:3",
+            "pod-priority-preemption:5",
+            "pod-priority-preemption:4",
+            "pod-priority-preemption:8",
+            "pod-priority-preemption:34"
+          ]
+        },
+        {
+          "id": "t14",
+          "kind": "paraphrase",
+          "completion_rank": null,
+          "hit_in_budget": false,
+          "top5_chars": 3007,
+          "latency_ms": 5.583416001172736,
+          "top_chunks": [
+            "dynamic-provisioning:6",
+            "statefulset:16",
+            "persistent-volumes:59",
+            "storage-classes:4",
+            "persistent-volumes:15"
+          ]
+        },
+        {
+          "id": "t15",
+          "kind": "paraphrase",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3152,
+          "latency_ms": 5.3602500120177865,
+          "top_chunks": [
+            "statefulset:29",
+            "statefulset:3",
+            "statefulset:5",
+            "statefulset:24",
+            "statefulset:33"
+          ]
+        },
+        {
+          "id": "t16",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2859,
+          "latency_ms": 5.074500004411675,
+          "top_chunks": [
+            "secret:1",
+            "secret:32",
+            "secret:39",
+            "secret:41",
+            "secret:2"
+          ]
+        },
+        {
+          "id": "t17",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2982,
+          "latency_ms": 4.834457999095321,
+          "top_chunks": [
+            "secret:29",
+            "pod-lifecycle:38",
+            "horizontal-pod-autoscale:26",
+            "manage-resources-containers:30",
+            "secret:43"
+          ]
+        },
+        {
+          "id": "t18",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 3481,
+          "latency_ms": 5.331416992703453,
+          "top_chunks": [
+            "sidecar-containers:10",
+            "sidecar-containers:4",
+            "init-containers:18",
+            "pod-lifecycle:37",
+            "manage-resources-containers:9"
+          ]
+        },
+        {
+          "id": "t19",
+          "kind": "lookup",
+          "completion_rank": 3,
+          "hit_in_budget": true,
+          "top5_chars": 3995,
+          "latency_ms": 5.066875004558824,
+          "top_chunks": [
+            "pod-lifecycle:55",
+            "probes:3",
+            "ephemeral-containers:2",
+            "pod-lifecycle:53",
+            "probes:10"
+          ]
+        },
+        {
+          "id": "t20",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3989,
+          "latency_ms": 5.3259999986039475,
+          "top_chunks": [
+            "api-eviction:2",
+            "pod-priority-preemption:19",
+            "node-pressure-eviction:0",
+            "disruptions:5",
+            "disruptions:8"
+          ]
+        },
+        {
+          "id": "t21",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3591,
+          "latency_ms": 4.89620900771115,
+          "top_chunks": [
+            "ttlafterfinished:1",
+            "ttlafterfinished:0",
+            "ttlafterfinished:4",
+            "job:63",
+            "ttlafterfinished:2"
+          ]
+        },
+        {
+          "id": "t22",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 3382,
+          "latency_ms": 5.465209003887139,
+          "top_chunks": [
+            "dns-pod-service:16",
+            "dns-pod-service:17",
+            "dns-pod-service:15",
+            "dns-pod-service:0",
+            "dns-pod-service:19"
+          ]
+        },
+        {
+          "id": "t23",
+          "kind": "lookup",
+          "completion_rank": 3,
+          "hit_in_budget": true,
+          "top5_chars": 3418,
+          "latency_ms": 5.330999993020669,
+          "top_chunks": [
+            "pod-priority-preemption:18",
+            "pod-lifecycle:58",
+            "pod-priority-preemption:32",
+            "node-pressure-eviction:15",
+            "probes:19"
+          ]
+        },
+        {
+          "id": "t24",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2912,
+          "latency_ms": 5.417041000328027,
+          "top_chunks": [
+            "probes:18",
+            "probes:17",
+            "probes:9",
+            "probes:8",
+            "probes:21"
+          ]
+        },
+        {
+          "id": "t25",
+          "kind": "lookup",
+          "completion_rank": 6,
+          "hit_in_budget": false,
+          "top5_chars": 3608,
+          "latency_ms": 5.052041000453755,
+          "top_chunks": [
+            "probes:29",
+            "pod-lifecycle:55",
+            "node-pressure-eviction:25",
+            "probes:3",
+            "probes:8"
+          ]
+        },
+        {
+          "id": "t26",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3413,
+          "latency_ms": 5.05187499220483,
+          "top_chunks": [
+            "cron-jobs:12",
+            "cron-jobs:19",
+            "cron-jobs:18",
+            "cron-jobs:16",
+            "cron-jobs:10"
+          ]
+        },
+        {
+          "id": "t27",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2298,
+          "latency_ms": 5.260167003143579,
+          "top_chunks": [
+            "network-policies:14",
+            "network-policies:18",
+            "network-policies:16",
+            "network-policies:1",
+            "network-policies:20"
+          ]
+        },
+        {
+          "id": "t28",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3081,
+          "latency_ms": 5.3845829970669,
+          "top_chunks": [
+            "persistent-volumes:15",
+            "storage-classes:8",
+            "storage-classes:1",
+            "persistent-volumes:18",
+            "dynamic-provisioning:4"
+          ]
+        },
+        {
+          "id": "t29",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3177,
+          "latency_ms": 5.4425840062322095,
+          "top_chunks": [
+            "pod-qos:1",
+            "node-pressure-eviction:31",
+            "pod-priority-preemption:34",
+            "pod-qos:0",
+            "pod-qos:6"
+          ]
+        },
+        {
+          "id": "t30",
+          "kind": "lookup",
+          "completion_rank": 5,
+          "hit_in_budget": false,
+          "top5_chars": 3320,
+          "latency_ms": 5.230041002505459,
+          "top_chunks": [
+            "configmap:7",
+            "configmap:0",
+            "configmap:2",
+            "configmap:6",
+            "configmap:1"
+          ]
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "chunking": "structured",
+      "retrieval": "hybrid",
+      "n": 30,
+      "chunks": 1176,
+      "truncated_chunk_rate": 0.055272108843537414,
+      "recall@1": 0.6,
+      "recall@3": 0.8333333333333334,
+      "recall@5": 0.9,
+      "recall@10": 0.9333333333333333,
+      "recall@5_ci95": [
+        0.7437855868473339,
+        0.9654007400402839
+      ],
+      "mrr@10": 0.7188888888888889,
+      "recall@3000chars": 0.8333333333333334,
+      "mean_top5_chars": 3481.0333333333333,
+      "median_latency_ms": 5.414625004050322,
+      "raw": [
+        {
+          "id": "t01",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2152,
+          "latency_ms": 8.309666998684406,
+          "top_chunks": [
+            "cron-jobs:1",
+            "cron-jobs:18",
+            "cron-jobs:0",
+            "cron-jobs:14",
+            "cron-jobs:2"
+          ]
+        },
+        {
+          "id": "t02",
+          "kind": "paraphrase",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 4033,
+          "latency_ms": 7.43362499633804,
+          "top_chunks": [
+            "cron-jobs:20",
+            "cron-jobs:10",
+            "cron-jobs:18",
+            "cron-jobs:16",
+            "cron-jobs:8"
+          ]
+        },
+        {
+          "id": "t03",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3157,
+          "latency_ms": 7.56220800394658,
+          "top_chunks": [
+            "endpoint-slices:2",
+            "endpoint-slices:9",
+            "endpoint-slices:15",
+            "service:17",
+            "endpoint-slices:13"
+          ]
+        },
+        {
+          "id": "t04",
+          "kind": "lookup",
+          "completion_rank": 20,
+          "hit_in_budget": false,
+          "top5_chars": 3955,
+          "latency_ms": 6.232874991837889,
+          "top_chunks": [
+            "horizontal-pod-autoscale:9",
+            "horizontal-pod-autoscale:13",
+            "horizontal-pod-autoscale:1",
+            "horizontal-pod-autoscale:41",
+            "horizontal-pod-autoscale:0"
+          ]
+        },
+        {
+          "id": "t05",
+          "kind": "paraphrase",
+          "completion_rank": 19,
+          "hit_in_budget": false,
+          "top5_chars": 3258,
+          "latency_ms": 5.4810840083519,
+          "top_chunks": [
+            "topology-spread-constraints:1",
+            "horizontal-pod-autoscale:33",
+            "horizontal-pod-autoscale:31",
+            "horizontal-pod-autoscale:19",
+            "horizontal-pod-autoscale:18"
+          ]
+        },
+        {
+          "id": "t06",
+          "kind": "lookup",
+          "completion_rank": 5,
+          "hit_in_budget": false,
+          "top5_chars": 3573,
+          "latency_ms": 5.803207997814752,
+          "top_chunks": [
+            "deployment:75",
+            "statefulset:28",
+            "deployment:74",
+            "deployment:73",
+            "deployment:14"
+          ]
+        },
+        {
+          "id": "t07",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3983,
+          "latency_ms": 5.663541000103578,
+          "top_chunks": [
+            "node-pressure-eviction:17",
+            "node-pressure-eviction:38",
+            "node-pressure-eviction:14",
+            "node-pressure-eviction:42",
+            "node-pressure-eviction:8"
+          ]
+        },
+        {
+          "id": "t08",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3771,
+          "latency_ms": 5.189540999708697,
+          "top_chunks": [
+            "job:38",
+            "job:48",
+            "job:42",
+            "cron-jobs:12",
+            "cron-jobs:19"
+          ]
+        },
+        {
+          "id": "t09",
+          "kind": "paraphrase",
+          "completion_rank": 3,
+          "hit_in_budget": true,
+          "top5_chars": 3982,
+          "latency_ms": 5.348624996258877,
+          "top_chunks": [
+            "statefulset:47",
+            "job:49",
+            "persistent-volumes:10",
+            "ephemeral-volumes:9",
+            "disruptions:16"
+          ]
+        },
+        {
+          "id": "t10",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4020,
+          "latency_ms": 5.389333004131913,
+          "top_chunks": [
+            "storage-classes:2",
+            "persistent-volumes:61",
+            "persistent-volumes:81",
+            "persistent-volumes:59",
+            "storage-classes:1"
+          ]
+        },
+        {
+          "id": "t11",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3979,
+          "latency_ms": 5.430958000943065,
+          "top_chunks": [
+            "taint-and-toleration:20",
+            "taint-and-toleration:6",
+            "taint-and-toleration:7",
+            "taint-and-toleration:19",
+            "taint-and-toleration:3"
+          ]
+        },
+        {
+          "id": "t12",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2821,
+          "latency_ms": 5.301666999002919,
+          "top_chunks": [
+            "pod-priority-preemption:2",
+            "pod-priority-preemption:4",
+            "pod-priority-preemption:3",
+            "pod-priority-preemption:5",
+            "pod-priority-preemption:8"
+          ]
+        },
+        {
+          "id": "t13",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2672,
+          "latency_ms": 5.398792010964826,
+          "top_chunks": [
+            "pod-priority-preemption:3",
+            "pod-priority-preemption:4",
+            "pod-priority-preemption:8",
+            "pod-priority-preemption:5",
+            "pod-priority-preemption:30"
+          ]
+        },
+        {
+          "id": "t14",
+          "kind": "paraphrase",
+          "completion_rank": 5,
+          "hit_in_budget": false,
+          "top5_chars": 3223,
+          "latency_ms": 5.6130419980036095,
+          "top_chunks": [
+            "dynamic-provisioning:6",
+            "statefulset:16",
+            "dynamic-provisioning:2",
+            "statefulset:3",
+            "storage-classes:33"
+          ]
+        },
+        {
+          "id": "t15",
+          "kind": "paraphrase",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3560,
+          "latency_ms": 5.5427919869543985,
+          "top_chunks": [
+            "statefulset:29",
+            "deployment:27",
+            "statefulset:24",
+            "statefulset:25",
+            "statefulset:30"
+          ]
+        },
+        {
+          "id": "t16",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3553,
+          "latency_ms": 5.099249989143573,
+          "top_chunks": [
+            "secret:1",
+            "secret:43",
+            "secret:32",
+            "secret:0",
+            "secret:2"
+          ]
+        },
+        {
+          "id": "t17",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2975,
+          "latency_ms": 4.874083009781316,
+          "top_chunks": [
+            "secret:29",
+            "secret:43",
+            "secret:11",
+            "secret:8",
+            "secret:30"
+          ]
+        },
+        {
+          "id": "t18",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3782,
+          "latency_ms": 5.290166998747736,
+          "top_chunks": [
+            "sidecar-containers:4",
+            "pod-lifecycle:26",
+            "sidecar-containers:9",
+            "sidecar-containers:10",
+            "sidecar-containers:1"
+          ]
+        },
+        {
+          "id": "t19",
+          "kind": "lookup",
+          "completion_rank": 6,
+          "hit_in_budget": false,
+          "top5_chars": 3834,
+          "latency_ms": 5.328707993612625,
+          "top_chunks": [
+            "probes:3",
+            "pod-lifecycle:55",
+            "probes:8",
+            "probes:10",
+            "probes:9"
+          ]
+        },
+        {
+          "id": "t20",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3969,
+          "latency_ms": 5.506750007043593,
+          "top_chunks": [
+            "api-eviction:2",
+            "api-eviction:0",
+            "disruptions:8",
+            "node-pressure-eviction:0",
+            "disruptions:15"
+          ]
+        },
+        {
+          "id": "t21",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4115,
+          "latency_ms": 4.972125010681339,
+          "top_chunks": [
+            "ttlafterfinished:1",
+            "job:64",
+            "ttlafterfinished:0",
+            "job:63",
+            "ttlafterfinished:2"
+          ]
+        },
+        {
+          "id": "t22",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 3876,
+          "latency_ms": 5.506041008629836,
+          "top_chunks": [
+            "dns-pod-service:16",
+            "dns-pod-service:17",
+            "dns-pod-service:19",
+            "dns-pod-service:15",
+            "dns-pod-service:14"
+          ]
+        },
+        {
+          "id": "t23",
+          "kind": "lookup",
+          "completion_rank": 3,
+          "hit_in_budget": true,
+          "top5_chars": 3418,
+          "latency_ms": 5.688457997166552,
+          "top_chunks": [
+            "pod-priority-preemption:18",
+            "pod-lifecycle:58",
+            "probes:19",
+            "pod-lifecycle:57",
+            "node-pressure-eviction:15"
+          ]
+        },
+        {
+          "id": "t24",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4256,
+          "latency_ms": 5.5191669962368906,
+          "top_chunks": [
+            "probes:18",
+            "job:45",
+            "job:35",
+            "probes:8",
+            "job:44"
+          ]
+        },
+        {
+          "id": "t25",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 3583,
+          "latency_ms": 5.141375004313886,
+          "top_chunks": [
+            "probes:29",
+            "probes:16",
+            "pod-lifecycle:55",
+            "probes:3",
+            "probes:17"
+          ]
+        },
+        {
+          "id": "t26",
+          "kind": "lookup",
+          "completion_rank": 3,
+          "hit_in_budget": true,
+          "top5_chars": 2973,
+          "latency_ms": 5.132042002514936,
+          "top_chunks": [
+            "cron-jobs:18",
+            "cron-jobs:19",
+            "cron-jobs:12",
+            "cron-jobs:16",
+            "cron-jobs:0"
+          ]
+        },
+        {
+          "id": "t27",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 1869,
+          "latency_ms": 5.159958003787324,
+          "top_chunks": [
+            "network-policies:14",
+            "network-policies:1",
+            "network-policies:2",
+            "network-policies:16",
+            "network-policies:18"
+          ]
+        },
+        {
+          "id": "t28",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3081,
+          "latency_ms": 5.414625004050322,
+          "top_chunks": [
+            "storage-classes:8",
+            "storage-classes:1",
+            "persistent-volumes:15",
+            "persistent-volumes:18",
+            "dynamic-provisioning:4"
+          ]
+        },
+        {
+          "id": "t29",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3688,
+          "latency_ms": 5.388916993979365,
+          "top_chunks": [
+            "pod-qos:1",
+            "node-pressure-eviction:31",
+            "pod-priority-preemption:34",
+            "pod-qos:16",
+            "pod-qos:0"
+          ]
+        },
+        {
+          "id": "t30",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 3320,
+          "latency_ms": 5.242583007202484,
+          "top_chunks": [
+            "configmap:0",
+            "configmap:1",
+            "configmap:2",
+            "configmap:6",
+            "configmap:7"
+          ]
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "chunking": "contextual",
+      "retrieval": "dense",
+      "n": 30,
+      "chunks": 1176,
+      "truncated_chunk_rate": 0.07908163265306123,
+      "recall@1": 0.5333333333333333,
+      "recall@3": 0.7,
+      "recall@5": 0.7666666666666667,
+      "recall@10": 0.8666666666666667,
+      "recall@5_ci95": [
+        0.5907132766967574,
+        0.8820776078949878
+      ],
+      "mrr@10": 0.6325925925925926,
+      "recall@3000chars": 0.7,
+      "mean_top5_chars": 3367.6666666666665,
+      "median_latency_ms": 5.382792005548254,
+      "raw": [
+        {
+          "id": "t01",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2529,
+          "latency_ms": 8.24412499787286,
+          "top_chunks": [
+            "cron-jobs:1",
+            "cron-jobs:14",
+            "cron-jobs:20",
+            "cron-jobs:18",
+            "cron-jobs:21"
+          ]
+        },
+        {
+          "id": "t02",
+          "kind": "paraphrase",
+          "completion_rank": 4,
+          "hit_in_budget": false,
+          "top5_chars": 4046,
+          "latency_ms": 7.417458007694222,
+          "top_chunks": [
+            "cron-jobs:11",
+            "cron-jobs:18",
+            "cron-jobs:20",
+            "cron-jobs:10",
+            "cron-jobs:19"
+          ]
+        },
+        {
+          "id": "t03",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2408,
+          "latency_ms": 5.839332996401936,
+          "top_chunks": [
+            "endpoint-slices:2",
+            "endpoint-slices:9",
+            "endpoint-slices:16",
+            "endpoint-slices:13",
+            "endpoint-slices:3"
+          ]
+        },
+        {
+          "id": "t04",
+          "kind": "lookup",
+          "completion_rank": null,
+          "hit_in_budget": false,
+          "top5_chars": 4389,
+          "latency_ms": 5.883042002096772,
+          "top_chunks": [
+            "horizontal-pod-autoscale:9",
+            "horizontal-pod-autoscale:33",
+            "horizontal-pod-autoscale:31",
+            "horizontal-pod-autoscale:13",
+            "horizontal-pod-autoscale:8"
+          ]
+        },
+        {
+          "id": "t05",
+          "kind": "paraphrase",
+          "completion_rank": 11,
+          "hit_in_budget": false,
+          "top5_chars": 3626,
+          "latency_ms": 5.372625004383735,
+          "top_chunks": [
+            "horizontal-pod-autoscale:18",
+            "deployment:45",
+            "horizontal-pod-autoscale:33",
+            "horizontal-pod-autoscale:31",
+            "deployment:21"
+          ]
+        },
+        {
+          "id": "t06",
+          "kind": "lookup",
+          "completion_rank": 8,
+          "hit_in_budget": false,
+          "top5_chars": 3282,
+          "latency_ms": 5.800250000902452,
+          "top_chunks": [
+            "statefulset:28",
+            "deployment:74",
+            "deployment:75",
+            "deployment:15",
+            "deployment:20"
+          ]
+        },
+        {
+          "id": "t07",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3935,
+          "latency_ms": 5.710333993192762,
+          "top_chunks": [
+            "node-pressure-eviction:17",
+            "node-pressure-eviction:8",
+            "node-pressure-eviction:38",
+            "node-pressure-eviction:47",
+            "node-pressure-eviction:42"
+          ]
+        },
+        {
+          "id": "t08",
+          "kind": "lookup",
+          "completion_rank": 3,
+          "hit_in_budget": true,
+          "top5_chars": 3747,
+          "latency_ms": 5.247749999398366,
+          "top_chunks": [
+            "cron-jobs:12",
+            "cron-jobs:19",
+            "job:38",
+            "job:58",
+            "job:48"
+          ]
+        },
+        {
+          "id": "t09",
+          "kind": "paraphrase",
+          "completion_rank": null,
+          "hit_in_budget": false,
+          "top5_chars": 3738,
+          "latency_ms": 5.457667008158751,
+          "top_chunks": [
+            "pod-lifecycle:9",
+            "manage-resources-containers:52",
+            "disruptions:16",
+            "pod-lifecycle:7",
+            "job:49"
+          ]
+        },
+        {
+          "id": "t10",
+          "kind": "lookup",
+          "completion_rank": 8,
+          "hit_in_budget": false,
+          "top5_chars": 2743,
+          "latency_ms": 5.287249994580634,
+          "top_chunks": [
+            "storage-classes:1",
+            "persistent-volumes:63",
+            "storage-classes:4",
+            "persistent-volumes:60",
+            "persistent-volumes:58"
+          ]
+        },
+        {
+          "id": "t11",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4541,
+          "latency_ms": 5.457082996144891,
+          "top_chunks": [
+            "taint-and-toleration:20",
+            "taint-and-toleration:6",
+            "disruptions:16",
+            "taint-and-toleration:19",
+            "pod-lifecycle:0"
+          ]
+        },
+        {
+          "id": "t12",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3654,
+          "latency_ms": 5.2970420074416324,
+          "top_chunks": [
+            "pod-priority-preemption:2",
+            "pod-priority-preemption:3",
+            "pod-priority-preemption:4",
+            "pod-priority-preemption:0",
+            "pod-priority-preemption:9"
+          ]
+        },
+        {
+          "id": "t13",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3269,
+          "latency_ms": 5.335041001671925,
+          "top_chunks": [
+            "pod-priority-preemption:3",
+            "pod-priority-preemption:4",
+            "pod-priority-preemption:8",
+            "pod-priority-preemption:2",
+            "pod-priority-preemption:30"
+          ]
+        },
+        {
+          "id": "t14",
+          "kind": "paraphrase",
+          "completion_rank": 5,
+          "hit_in_budget": false,
+          "top5_chars": 3421,
+          "latency_ms": 5.639042006805539,
+          "top_chunks": [
+            "storage-classes:11",
+            "dynamic-provisioning:6",
+            "ephemeral-volumes:8",
+            "dynamic-provisioning:2",
+            "storage-classes:12"
+          ]
+        },
+        {
+          "id": "t15",
+          "kind": "paraphrase",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2907,
+          "latency_ms": 5.654792010318488,
+          "top_chunks": [
+            "statefulset:29",
+            "deployment:27",
+            "deployment:33",
+            "statefulset:30",
+            "statefulset:25"
+          ]
+        },
+        {
+          "id": "t16",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3939,
+          "latency_ms": 5.252707996987738,
+          "top_chunks": [
+            "secret:1",
+            "secret:43",
+            "secret:2",
+            "secret:0",
+            "secret:31"
+          ]
+        },
+        {
+          "id": "t17",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2181,
+          "latency_ms": 4.99337499786634,
+          "top_chunks": [
+            "secret:29",
+            "secret:26",
+            "secret:0",
+            "secret:28",
+            "secret:45"
+          ]
+        },
+        {
+          "id": "t18",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2878,
+          "latency_ms": 5.211625000811182,
+          "top_chunks": [
+            "sidecar-containers:4",
+            "pod-lifecycle:26",
+            "sidecar-containers:3",
+            "sidecar-containers:5",
+            "sidecar-containers:2"
+          ]
+        },
+        {
+          "id": "t19",
+          "kind": "lookup",
+          "completion_rank": 19,
+          "hit_in_budget": false,
+          "top5_chars": 3332,
+          "latency_ms": 5.2235839975764975,
+          "top_chunks": [
+            "probes:8",
+            "probes:3",
+            "pod-lifecycle:55",
+            "probes:9",
+            "probes:0"
+          ]
+        },
+        {
+          "id": "t20",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3886,
+          "latency_ms": 5.382792005548254,
+          "top_chunks": [
+            "api-eviction:2",
+            "api-eviction:0",
+            "api-eviction:3",
+            "api-eviction:4",
+            "disruptions:15"
+          ]
+        },
+        {
+          "id": "t21",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 3150,
+          "latency_ms": 4.971083995769732,
+          "top_chunks": [
+            "job:64",
+            "ttlafterfinished:1",
+            "ttlafterfinished:0",
+            "ttlafterfinished:3",
+            "job:55"
+          ]
+        },
+        {
+          "id": "t22",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3427,
+          "latency_ms": 5.478874998516403,
+          "top_chunks": [
+            "dns-pod-service:17",
+            "dns-pod-service:16",
+            "dns-pod-service:19",
+            "dns-pod-service:3",
+            "dns-pod-service:14"
+          ]
+        },
+        {
+          "id": "t23",
+          "kind": "lookup",
+          "completion_rank": 3,
+          "hit_in_budget": true,
+          "top5_chars": 3330,
+          "latency_ms": 5.576916999416426,
+          "top_chunks": [
+            "pod-priority-preemption:18",
+            "pod-lifecycle:58",
+            "pod-lifecycle:9",
+            "pod-lifecycle:14",
+            "deployment:80"
+          ]
+        },
+        {
+          "id": "t24",
+          "kind": "lookup",
+          "completion_rank": 9,
+          "hit_in_budget": false,
+          "top5_chars": 4023,
+          "latency_ms": 5.561082987696864,
+          "top_chunks": [
+            "job:48",
+            "job:35",
+            "pod-lifecycle:15",
+            "job:38",
+            "pod-lifecycle:16"
+          ]
+        },
+        {
+          "id": "t25",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2192,
+          "latency_ms": 5.044292003731243,
+          "top_chunks": [
+            "probes:17",
+            "probes:22",
+            "probes:16",
+            "probes:7",
+            "probes:29"
+          ]
+        },
+        {
+          "id": "t26",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3966,
+          "latency_ms": 5.23245899239555,
+          "top_chunks": [
+            "cron-jobs:12",
+            "cron-jobs:19",
+            "cron-jobs:18",
+            "cron-jobs:20",
+            "cron-jobs:10"
+          ]
+        },
+        {
+          "id": "t27",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 2250,
+          "latency_ms": 5.1725419907597825,
+          "top_chunks": [
+            "network-policies:32",
+            "network-policies:14",
+            "network-policies:1",
+            "network-policies:2",
+            "network-policies:23"
+          ]
+        },
+        {
+          "id": "t28",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3390,
+          "latency_ms": 5.344707999029197,
+          "top_chunks": [
+            "storage-classes:8",
+            "dynamic-provisioning:4",
+            "dynamic-provisioning:3",
+            "storage-classes:1",
+            "persistent-volumes:15"
+          ]
+        },
+        {
+          "id": "t29",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 3473,
+          "latency_ms": 5.511124996701255,
+          "top_chunks": [
+            "pod-qos:16",
+            "pod-qos:1",
+            "node-pressure-eviction:31",
+            "pod-qos:0",
+            "node-pressure-eviction:40"
+          ]
+        },
+        {
+          "id": "t30",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3378,
+          "latency_ms": 5.364666998502798,
+          "top_chunks": [
+            "configmap:1",
+            "configmap:0",
+            "configmap:2",
+            "configmap:6",
+            "configmap:3"
+          ]
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "chunking": "contextual",
+      "retrieval": "bm25",
+      "n": 30,
+      "chunks": 1176,
+      "truncated_chunk_rate": 0.07908163265306123,
+      "recall@1": 0.6,
+      "recall@3": 0.8,
+      "recall@5": 0.8333333333333334,
+      "recall@10": 0.9333333333333333,
+      "recall@5_ci95": [
+        0.6643529481431982,
+        0.9266356575964831
+      ],
+      "mrr@10": 0.700595238095238,
+      "recall@3000chars": 0.8333333333333334,
+      "mean_top5_chars": 3434.5,
+      "median_latency_ms": 5.414125000243075,
+      "raw": [
+        {
+          "id": "t01",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2344,
+          "latency_ms": 8.148125009029172,
+          "top_chunks": [
+            "cron-jobs:1",
+            "cron-jobs:18",
+            "cron-jobs:0",
+            "cron-jobs:16",
+            "cron-jobs:14"
+          ]
+        },
+        {
+          "id": "t02",
+          "kind": "paraphrase",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3902,
+          "latency_ms": 7.1767089975764975,
+          "top_chunks": [
+            "cron-jobs:10",
+            "cron-jobs:8",
+            "cron-jobs:20",
+            "cron-jobs:16",
+            "cron-jobs:19"
+          ]
+        },
+        {
+          "id": "t03",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 3307,
+          "latency_ms": 7.306833998882212,
+          "top_chunks": [
+            "endpoint-slices:15",
+            "endpoint-slices:2",
+            "endpoint-slices:16",
+            "service:15",
+            "service:17"
+          ]
+        },
+        {
+          "id": "t04",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4399,
+          "latency_ms": 6.198500006576069,
+          "top_chunks": [
+            "horizontal-pod-autoscale:2",
+            "horizontal-pod-autoscale:9",
+            "horizontal-pod-autoscale:7",
+            "horizontal-pod-autoscale:1",
+            "horizontal-pod-autoscale:13"
+          ]
+        },
+        {
+          "id": "t05",
+          "kind": "paraphrase",
+          "completion_rank": null,
+          "hit_in_budget": false,
+          "top5_chars": 3975,
+          "latency_ms": 5.155125007149763,
+          "top_chunks": [
+            "horizontal-pod-autoscale:42",
+            "topology-spread-constraints:1",
+            "horizontal-pod-autoscale:19",
+            "disruptions:5",
+            "pod-lifecycle:15"
+          ]
+        },
+        {
+          "id": "t06",
+          "kind": "lookup",
+          "completion_rank": 7,
+          "hit_in_budget": false,
+          "top5_chars": 4053,
+          "latency_ms": 5.942540999967605,
+          "top_chunks": [
+            "deployment:75",
+            "deployment:74",
+            "statefulset:28",
+            "deployment:38",
+            "horizontal-pod-autoscale:19"
+          ]
+        },
+        {
+          "id": "t07",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4279,
+          "latency_ms": 5.646333011100069,
+          "top_chunks": [
+            "node-pressure-eviction:17",
+            "node-pressure-eviction:38",
+            "node-pressure-eviction:14",
+            "node-pressure-eviction:18",
+            "node-pressure-eviction:42"
+          ]
+        },
+        {
+          "id": "t08",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3288,
+          "latency_ms": 5.063625008915551,
+          "top_chunks": [
+            "job:38",
+            "job:48",
+            "cron-jobs:12",
+            "job:46",
+            "job:39"
+          ]
+        },
+        {
+          "id": "t09",
+          "kind": "paraphrase",
+          "completion_rank": 8,
+          "hit_in_budget": false,
+          "top5_chars": 3522,
+          "latency_ms": 5.283790989778936,
+          "top_chunks": [
+            "endpoint-slices:6",
+            "api-eviction:4",
+            "statefulset:47",
+            "ephemeral-volumes:9",
+            "persistent-volumes:11"
+          ]
+        },
+        {
+          "id": "t10",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4220,
+          "latency_ms": 5.259874989860691,
+          "top_chunks": [
+            "storage-classes:2",
+            "persistent-volumes:6",
+            "persistent-volumes:81",
+            "storage-classes:1",
+            "persistent-volumes:59"
+          ]
+        },
+        {
+          "id": "t11",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4067,
+          "latency_ms": 5.407749995356426,
+          "top_chunks": [
+            "taint-and-toleration:20",
+            "taint-and-toleration:6",
+            "taint-and-toleration:7",
+            "daemonset:10",
+            "taint-and-toleration:19"
+          ]
+        },
+        {
+          "id": "t12",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2821,
+          "latency_ms": 5.110707992571406,
+          "top_chunks": [
+            "pod-priority-preemption:2",
+            "pod-priority-preemption:5",
+            "pod-priority-preemption:4",
+            "pod-priority-preemption:8",
+            "pod-priority-preemption:3"
+          ]
+        },
+        {
+          "id": "t13",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2883,
+          "latency_ms": 5.406249998486601,
+          "top_chunks": [
+            "pod-priority-preemption:3",
+            "pod-priority-preemption:5",
+            "pod-priority-preemption:8",
+            "pod-priority-preemption:4",
+            "pod-priority-preemption:34"
+          ]
+        },
+        {
+          "id": "t14",
+          "kind": "paraphrase",
+          "completion_rank": null,
+          "hit_in_budget": false,
+          "top5_chars": 3340,
+          "latency_ms": 5.433124999399297,
+          "top_chunks": [
+            "persistent-volumes:59",
+            "dynamic-provisioning:6",
+            "persistent-volumes:62",
+            "statefulset:16",
+            "storage-classes:4"
+          ]
+        },
+        {
+          "id": "t15",
+          "kind": "paraphrase",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3225,
+          "latency_ms": 5.460250002215616,
+          "top_chunks": [
+            "statefulset:29",
+            "statefulset:3",
+            "statefulset:5",
+            "statefulset:24",
+            "statefulset:36"
+          ]
+        },
+        {
+          "id": "t16",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3687,
+          "latency_ms": 4.88404200586956,
+          "top_chunks": [
+            "secret:1",
+            "secret:32",
+            "secret:33",
+            "secret:39",
+            "secret:44"
+          ]
+        },
+        {
+          "id": "t17",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2982,
+          "latency_ms": 4.689791006967425,
+          "top_chunks": [
+            "secret:29",
+            "pod-lifecycle:38",
+            "horizontal-pod-autoscale:26",
+            "manage-resources-containers:30",
+            "secret:43"
+          ]
+        },
+        {
+          "id": "t18",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 3481,
+          "latency_ms": 5.310499996994622,
+          "top_chunks": [
+            "sidecar-containers:10",
+            "sidecar-containers:4",
+            "init-containers:18",
+            "pod-lifecycle:37",
+            "manage-resources-containers:9"
+          ]
+        },
+        {
+          "id": "t19",
+          "kind": "lookup",
+          "completion_rank": 3,
+          "hit_in_budget": true,
+          "top5_chars": 3493,
+          "latency_ms": 5.414125000243075,
+          "top_chunks": [
+            "pod-lifecycle:55",
+            "probes:3",
+            "ephemeral-containers:2",
+            "probes:0",
+            "pod-lifecycle:53"
+          ]
+        },
+        {
+          "id": "t20",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3869,
+          "latency_ms": 5.571207992034033,
+          "top_chunks": [
+            "api-eviction:2",
+            "pod-priority-preemption:19",
+            "node-pressure-eviction:0",
+            "disruptions:5",
+            "disruptions:9"
+          ]
+        },
+        {
+          "id": "t21",
+          "kind": "lookup",
+          "completion_rank": 3,
+          "hit_in_budget": true,
+          "top5_chars": 2635,
+          "latency_ms": 4.929957998683676,
+          "top_chunks": [
+            "ttlafterfinished:0",
+            "ttlafterfinished:4",
+            "ttlafterfinished:1",
+            "ttlafterfinished:2",
+            "ttlafterfinished:3"
+          ]
+        },
+        {
+          "id": "t22",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3382,
+          "latency_ms": 5.536459007998928,
+          "top_chunks": [
+            "dns-pod-service:17",
+            "dns-pod-service:16",
+            "dns-pod-service:15",
+            "dns-pod-service:0",
+            "dns-pod-service:19"
+          ]
+        },
+        {
+          "id": "t23",
+          "kind": "lookup",
+          "completion_rank": 3,
+          "hit_in_budget": true,
+          "top5_chars": 3508,
+          "latency_ms": 5.628665996482596,
+          "top_chunks": [
+            "pod-priority-preemption:18",
+            "pod-lifecycle:58",
+            "pod-priority-preemption:32",
+            "node-pressure-eviction:15",
+            "pod-lifecycle:57"
+          ]
+        },
+        {
+          "id": "t24",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2912,
+          "latency_ms": 5.452957993838936,
+          "top_chunks": [
+            "probes:18",
+            "probes:17",
+            "probes:9",
+            "probes:8",
+            "probes:21"
+          ]
+        },
+        {
+          "id": "t25",
+          "kind": "lookup",
+          "completion_rank": 6,
+          "hit_in_budget": false,
+          "top5_chars": 3608,
+          "latency_ms": 5.0466249958844855,
+          "top_chunks": [
+            "probes:29",
+            "pod-lifecycle:55",
+            "probes:3",
+            "node-pressure-eviction:25",
+            "probes:8"
+          ]
+        },
+        {
+          "id": "t26",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3413,
+          "latency_ms": 5.066249999799766,
+          "top_chunks": [
+            "cron-jobs:12",
+            "cron-jobs:19",
+            "cron-jobs:18",
+            "cron-jobs:16",
+            "cron-jobs:10"
+          ]
+        },
+        {
+          "id": "t27",
+          "kind": "lookup",
+          "completion_rank": 3,
+          "hit_in_budget": true,
+          "top5_chars": 2107,
+          "latency_ms": 4.951082999468781,
+          "top_chunks": [
+            "network-policies:18",
+            "network-policies:16",
+            "network-policies:14",
+            "network-policies:19",
+            "network-policies:8"
+          ]
+        },
+        {
+          "id": "t28",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3239,
+          "latency_ms": 5.623999997624196,
+          "top_chunks": [
+            "persistent-volumes:15",
+            "storage-classes:8",
+            "storage-classes:1",
+            "persistent-volumes:18",
+            "persistent-volumes:59"
+          ]
+        },
+        {
+          "id": "t29",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3774,
+          "latency_ms": 5.9460830088937655,
+          "top_chunks": [
+            "pod-qos:1",
+            "node-pressure-eviction:31",
+            "pod-qos:16",
+            "pod-priority-preemption:34",
+            "pod-qos:6"
+          ]
+        },
+        {
+          "id": "t30",
+          "kind": "lookup",
+          "completion_rank": 4,
+          "hit_in_budget": true,
+          "top5_chars": 3320,
+          "latency_ms": 5.36045798799023,
+          "top_chunks": [
+            "configmap:7",
+            "configmap:2",
+            "configmap:0",
+            "configmap:1",
+            "configmap:6"
+          ]
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "chunking": "contextual",
+      "retrieval": "hybrid",
+      "n": 30,
+      "chunks": 1176,
+      "truncated_chunk_rate": 0.07908163265306123,
+      "recall@1": 0.6666666666666666,
+      "recall@3": 0.7666666666666667,
+      "recall@5": 0.8333333333333334,
+      "recall@10": 0.9,
+      "recall@5_ci95": [
+        0.6643529481431982,
+        0.9266356575964831
+      ],
+      "mrr@10": 0.7409259259259259,
+      "recall@3000chars": 0.8,
+      "mean_top5_chars": 3430.1666666666665,
+      "median_latency_ms": 5.426457995781675,
+      "raw": [
+        {
+          "id": "t01",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2119,
+          "latency_ms": 8.208832994569093,
+          "top_chunks": [
+            "cron-jobs:1",
+            "cron-jobs:18",
+            "cron-jobs:14",
+            "cron-jobs:0",
+            "cron-jobs:21"
+          ]
+        },
+        {
+          "id": "t02",
+          "kind": "paraphrase",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4392,
+          "latency_ms": 7.782208995195106,
+          "top_chunks": [
+            "cron-jobs:10",
+            "cron-jobs:20",
+            "cron-jobs:11",
+            "cron-jobs:18",
+            "cron-jobs:8"
+          ]
+        },
+        {
+          "id": "t03",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2840,
+          "latency_ms": 5.718874992453493,
+          "top_chunks": [
+            "endpoint-slices:2",
+            "endpoint-slices:16",
+            "endpoint-slices:9",
+            "endpoint-slices:15",
+            "endpoint-slices:13"
+          ]
+        },
+        {
+          "id": "t04",
+          "kind": "lookup",
+          "completion_rank": null,
+          "hit_in_budget": false,
+          "top5_chars": 4195,
+          "latency_ms": 5.545874999370426,
+          "top_chunks": [
+            "horizontal-pod-autoscale:9",
+            "horizontal-pod-autoscale:31",
+            "horizontal-pod-autoscale:13",
+            "horizontal-pod-autoscale:1",
+            "horizontal-pod-autoscale:7"
+          ]
+        },
+        {
+          "id": "t05",
+          "kind": "paraphrase",
+          "completion_rank": null,
+          "hit_in_budget": false,
+          "top5_chars": 3571,
+          "latency_ms": 5.313582994858734,
+          "top_chunks": [
+            "horizontal-pod-autoscale:19",
+            "horizontal-pod-autoscale:33",
+            "horizontal-pod-autoscale:31",
+            "horizontal-pod-autoscale:18",
+            "horizontal-pod-autoscale:42"
+          ]
+        },
+        {
+          "id": "t06",
+          "kind": "lookup",
+          "completion_rank": 5,
+          "hit_in_budget": false,
+          "top5_chars": 3573,
+          "latency_ms": 5.771791998995468,
+          "top_chunks": [
+            "deployment:75",
+            "statefulset:28",
+            "deployment:74",
+            "deployment:73",
+            "deployment:14"
+          ]
+        },
+        {
+          "id": "t07",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3983,
+          "latency_ms": 5.8107079967157915,
+          "top_chunks": [
+            "node-pressure-eviction:17",
+            "node-pressure-eviction:38",
+            "node-pressure-eviction:8",
+            "node-pressure-eviction:14",
+            "node-pressure-eviction:42"
+          ]
+        },
+        {
+          "id": "t08",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3315,
+          "latency_ms": 5.020083000999875,
+          "top_chunks": [
+            "job:38",
+            "cron-jobs:12",
+            "job:48",
+            "cron-jobs:19",
+            "job:39"
+          ]
+        },
+        {
+          "id": "t09",
+          "kind": "paraphrase",
+          "completion_rank": 6,
+          "hit_in_budget": false,
+          "top5_chars": 4120,
+          "latency_ms": 5.335875001037493,
+          "top_chunks": [
+            "job:49",
+            "statefulset:47",
+            "pod-lifecycle:9",
+            "disruptions:16",
+            "ephemeral-volumes:9"
+          ]
+        },
+        {
+          "id": "t10",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 4020,
+          "latency_ms": 5.59975000214763,
+          "top_chunks": [
+            "storage-classes:1",
+            "storage-classes:2",
+            "persistent-volumes:81",
+            "persistent-volumes:61",
+            "persistent-volumes:59"
+          ]
+        },
+        {
+          "id": "t11",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3979,
+          "latency_ms": 5.443250003736466,
+          "top_chunks": [
+            "taint-and-toleration:20",
+            "taint-and-toleration:6",
+            "taint-and-toleration:19",
+            "taint-and-toleration:3",
+            "taint-and-toleration:7"
+          ]
+        },
+        {
+          "id": "t12",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2821,
+          "latency_ms": 5.307417013682425,
+          "top_chunks": [
+            "pod-priority-preemption:2",
+            "pod-priority-preemption:4",
+            "pod-priority-preemption:3",
+            "pod-priority-preemption:5",
+            "pod-priority-preemption:8"
+          ]
+        },
+        {
+          "id": "t13",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2672,
+          "latency_ms": 5.426457995781675,
+          "top_chunks": [
+            "pod-priority-preemption:3",
+            "pod-priority-preemption:4",
+            "pod-priority-preemption:8",
+            "pod-priority-preemption:5",
+            "pod-priority-preemption:30"
+          ]
+        },
+        {
+          "id": "t14",
+          "kind": "paraphrase",
+          "completion_rank": 12,
+          "hit_in_budget": false,
+          "top5_chars": 3259,
+          "latency_ms": 5.455708000226878,
+          "top_chunks": [
+            "dynamic-provisioning:6",
+            "statefulset:16",
+            "dynamic-provisioning:4",
+            "persistent-volumes:61",
+            "dynamic-provisioning:2"
+          ]
+        },
+        {
+          "id": "t15",
+          "kind": "paraphrase",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3240,
+          "latency_ms": 5.3176669898675755,
+          "top_chunks": [
+            "statefulset:29",
+            "deployment:27",
+            "statefulset:24",
+            "statefulset:36",
+            "statefulset:25"
+          ]
+        },
+        {
+          "id": "t16",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3692,
+          "latency_ms": 5.211833995417692,
+          "top_chunks": [
+            "secret:1",
+            "secret:32",
+            "secret:2",
+            "secret:43",
+            "secret:44"
+          ]
+        },
+        {
+          "id": "t17",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 2543,
+          "latency_ms": 4.85412499983795,
+          "top_chunks": [
+            "secret:29",
+            "secret:43",
+            "secret:11",
+            "secret:8",
+            "secret:27"
+          ]
+        },
+        {
+          "id": "t18",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3475,
+          "latency_ms": 5.27824999880977,
+          "top_chunks": [
+            "sidecar-containers:4",
+            "pod-lifecycle:26",
+            "sidecar-containers:3",
+            "sidecar-containers:5",
+            "sidecar-containers:9"
+          ]
+        },
+        {
+          "id": "t19",
+          "kind": "lookup",
+          "completion_rank": 9,
+          "hit_in_budget": false,
+          "top5_chars": 3529,
+          "latency_ms": 5.028916988521814,
+          "top_chunks": [
+            "pod-lifecycle:55",
+            "probes:3",
+            "probes:8",
+            "probes:0",
+            "probes:10"
+          ]
+        },
+        {
+          "id": "t20",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3969,
+          "latency_ms": 5.216667006607167,
+          "top_chunks": [
+            "api-eviction:2",
+            "api-eviction:0",
+            "node-pressure-eviction:0",
+            "disruptions:8",
+            "disruptions:15"
+          ]
+        },
+        {
+          "id": "t21",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 3159,
+          "latency_ms": 4.956832999596372,
+          "top_chunks": [
+            "ttlafterfinished:0",
+            "ttlafterfinished:1",
+            "job:64",
+            "ttlafterfinished:3",
+            "ttlafterfinished:2"
+          ]
+        },
+        {
+          "id": "t22",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3876,
+          "latency_ms": 5.487625006935559,
+          "top_chunks": [
+            "dns-pod-service:17",
+            "dns-pod-service:16",
+            "dns-pod-service:19",
+            "dns-pod-service:15",
+            "dns-pod-service:14"
+          ]
+        },
+        {
+          "id": "t23",
+          "kind": "lookup",
+          "completion_rank": 4,
+          "hit_in_budget": true,
+          "top5_chars": 3316,
+          "latency_ms": 6.975042007979937,
+          "top_chunks": [
+            "pod-priority-preemption:18",
+            "pod-lifecycle:58",
+            "pod-lifecycle:57",
+            "pod-priority-preemption:32",
+            "probes:19"
+          ]
+        },
+        {
+          "id": "t24",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 4054,
+          "latency_ms": 5.820916994707659,
+          "top_chunks": [
+            "probes:18",
+            "job:38",
+            "job:35",
+            "job:39",
+            "job:45"
+          ]
+        },
+        {
+          "id": "t25",
+          "kind": "lookup",
+          "completion_rank": 2,
+          "hit_in_budget": true,
+          "top5_chars": 3754,
+          "latency_ms": 5.24066700018011,
+          "top_chunks": [
+            "probes:29",
+            "probes:16",
+            "probes:3",
+            "probes:17",
+            "probes:8"
+          ]
+        },
+        {
+          "id": "t26",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3413,
+          "latency_ms": 4.987332999007776,
+          "top_chunks": [
+            "cron-jobs:12",
+            "cron-jobs:19",
+            "cron-jobs:18",
+            "cron-jobs:10",
+            "cron-jobs:16"
+          ]
+        },
+        {
+          "id": "t27",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 1937,
+          "latency_ms": 5.0760830054059625,
+          "top_chunks": [
+            "network-policies:14",
+            "network-policies:16",
+            "network-policies:19",
+            "network-policies:1",
+            "network-policies:18"
+          ]
+        },
+        {
+          "id": "t28",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3081,
+          "latency_ms": 5.203958004130982,
+          "top_chunks": [
+            "storage-classes:8",
+            "persistent-volumes:15",
+            "storage-classes:1",
+            "dynamic-provisioning:4",
+            "persistent-volumes:18"
+          ]
+        },
+        {
+          "id": "t29",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3688,
+          "latency_ms": 5.678042012732476,
+          "top_chunks": [
+            "pod-qos:1",
+            "pod-qos:16",
+            "node-pressure-eviction:31",
+            "pod-qos:0",
+            "pod-priority-preemption:34"
+          ]
+        },
+        {
+          "id": "t30",
+          "kind": "lookup",
+          "completion_rank": 1,
+          "hit_in_budget": true,
+          "top5_chars": 3320,
+          "latency_ms": 5.99841600342188,
+          "top_chunks": [
+            "configmap:1",
+            "configmap:0",
+            "configmap:2",
+            "configmap:6",
+            "configmap:7"
+          ]
+        }
+      ]
+    }
+  ]
+}

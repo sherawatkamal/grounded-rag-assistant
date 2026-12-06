@@ -1,0 +1,315 @@
+{
+  "source": "https://github.com/kubernetes/website",
+  "commit": "ee8a16e892f40c5da58832f70c85c5cc31f852ca",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "The Kubernetes Authors",
+  "modifications": "Hugo shortcodes, comments, link targets and 'What's next' lists removed.",
+  "documents": [
+    {
+      "doc_id": "configmap",
+      "title": "ConfigMaps",
+      "url": "https://kubernetes.io/docs/concepts/configuration/configmap/",
+      "source_path": "content/en/docs/concepts/configuration/configmap.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "09faad267df58d4148c673d034b09166c3eb6e8610e5eaed36f6aee64d6ab56a"
+    },
+    {
+      "doc_id": "secret",
+      "title": "Secrets",
+      "url": "https://kubernetes.io/docs/concepts/configuration/secret/",
+      "source_path": "content/en/docs/concepts/configuration/secret.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "b8b360513588f00230fcf62fd4a99de0db854f37a1cc10a482ff1f71041bb299"
+    },
+    {
+      "doc_id": "manage-resources-containers",
+      "title": "Resource Management for Pods and Containers",
+      "url": "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/",
+      "source_path": "content/en/docs/concepts/configuration/manage-resources-containers.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "dfc82fa86ebb736200fdf949a9515f62aed63dfcce0a99add0f695842abe0e9d"
+    },
+    {
+      "doc_id": "assign-pod-node",
+      "title": "Assigning Pods to Nodes",
+      "url": "https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/",
+      "source_path": "content/en/docs/concepts/scheduling-eviction/assign-pod-node.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "a0176deeb772f92c19fe172d0e624a347d7f9f98018b5a87b1ce1641a53b7618"
+    },
+    {
+      "doc_id": "taint-and-toleration",
+      "title": "Taints and Tolerations",
+      "url": "https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/",
+      "source_path": "content/en/docs/concepts/scheduling-eviction/taint-and-toleration.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "4dabe1b603fe25a8603d53881b8cfa086141f543e76a57338b9eb221ac87e7d2"
+    },
+    {
+      "doc_id": "pod-priority-preemption",
+      "title": "Pod Priority and Preemption",
+      "url": "https://kubernetes.io/docs/concepts/scheduling-eviction/pod-priority-preemption/",
+      "source_path": "content/en/docs/concepts/scheduling-eviction/pod-priority-preemption.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "ebc93c5573b0790285c9bdc15d6fcded6f5dfdad7682df899525abbbb98d550b"
+    },
+    {
+      "doc_id": "node-pressure-eviction",
+      "title": "Node-pressure Eviction",
+      "url": "https://kubernetes.io/docs/concepts/scheduling-eviction/node-pressure-eviction/",
+      "source_path": "content/en/docs/concepts/scheduling-eviction/node-pressure-eviction.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "7accd29d6188aee0df33ab1d147a02493d176cda16a8edbf5ff2562d261514ea"
+    },
+    {
+      "doc_id": "topology-spread-constraints",
+      "title": "Pod Topology Spread Constraints",
+      "url": "https://kubernetes.io/docs/concepts/scheduling-eviction/topology-spread-constraints/",
+      "source_path": "content/en/docs/concepts/scheduling-eviction/topology-spread-constraints.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "6fc67f0514df62ad61c2000e5d50248fd10de50b79830bc377a0428a5238d0bd"
+    },
+    {
+      "doc_id": "api-eviction",
+      "title": "API-initiated Eviction",
+      "url": "https://kubernetes.io/docs/concepts/scheduling-eviction/api-eviction/",
+      "source_path": "content/en/docs/concepts/scheduling-eviction/api-eviction.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "6835d89d9ba479b1929b33a0285ccb066ac2fe28baa6b3047ef7dc651a16b2d9"
+    },
+    {
+      "doc_id": "service",
+      "title": "Service",
+      "url": "https://kubernetes.io/docs/concepts/services-networking/service/",
+      "source_path": "content/en/docs/concepts/services-networking/service.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "8d899d66cb0c024bc01879b1883d69cf3a92c765c8db1fcaa0d1621fe35c2e62"
+    },
+    {
+      "doc_id": "ingress",
+      "title": "Ingress",
+      "url": "https://kubernetes.io/docs/concepts/services-networking/ingress/",
+      "source_path": "content/en/docs/concepts/services-networking/ingress.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "c855395f544d4fe5bbaab74fc8c12cdf05990c0e695d4514a0d8a08e6bf345cc"
+    },
+    {
+      "doc_id": "network-policies",
+      "title": "Network Policies",
+      "url": "https://kubernetes.io/docs/concepts/services-networking/network-policies/",
+      "source_path": "content/en/docs/concepts/services-networking/network-policies.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "91a78f0ecd034733db7b5d5334db530e9fe3b58e043eeb0d9214958f01d8dbf4"
+    },
+    {
+      "doc_id": "dns-pod-service",
+      "title": "DNS for Services and Pods",
+      "url": "https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/",
+      "source_path": "content/en/docs/concepts/services-networking/dns-pod-service.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "7f63d230d45d0488cdced64811176eac9604d4326920f744c4e9600dbda3e5b0"
+    },
+    {
+      "doc_id": "endpoint-slices",
+      "title": "EndpointSlices",
+      "url": "https://kubernetes.io/docs/concepts/services-networking/endpoint-slices/",
+      "source_path": "content/en/docs/concepts/services-networking/endpoint-slices.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "4806dbc57d71f808c9282dbefc29be66573d3afce74f0a3a989db2fde7eacc92"
+    },
+    {
+      "doc_id": "persistent-volumes",
+      "title": "Persistent Volumes",
+      "url": "https://kubernetes.io/docs/concepts/storage/persistent-volumes/",
+      "source_path": "content/en/docs/concepts/storage/persistent-volumes.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "dbbc559546a87efc553abdc5bddae6afe445c7328be6ff2f7cd5d0e4844e2da2"
+    },
+    {
+      "doc_id": "storage-classes",
+      "title": "Storage Classes",
+      "url": "https://kubernetes.io/docs/concepts/storage/storage-classes/",
+      "source_path": "content/en/docs/concepts/storage/storage-classes.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "a9d47ef7970cca1fac81c847943b7599b9994b5959599630a6ac23bec594f56b"
+    },
+    {
+      "doc_id": "dynamic-provisioning",
+      "title": "Dynamic Volume Provisioning",
+      "url": "https://kubernetes.io/docs/concepts/storage/dynamic-provisioning/",
+      "source_path": "content/en/docs/concepts/storage/dynamic-provisioning.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "f91cd51af00563b300c2ca112a8ab9c72bc78363e0d23e3957dda5c65d12dce5"
+    },
+    {
+      "doc_id": "volume-snapshots",
+      "title": "Volume Snapshots",
+      "url": "https://kubernetes.io/docs/concepts/storage/volume-snapshots/",
+      "source_path": "content/en/docs/concepts/storage/volume-snapshots.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "146b177b9feddc5e792c043ac39f736b8f1fac786a7049b93254bbfd626265ed"
+    },
+    {
+      "doc_id": "ephemeral-volumes",
+      "title": "Ephemeral Volumes",
+      "url": "https://kubernetes.io/docs/concepts/storage/ephemeral-volumes/",
+      "source_path": "content/en/docs/concepts/storage/ephemeral-volumes.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "fc500f152515fd4474e8ce3514411d5f67cdbb9f57869a1405d032e9bf51943c"
+    },
+    {
+      "doc_id": "deployment",
+      "title": "Deployments",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+      "source_path": "content/en/docs/concepts/workloads/controllers/deployment.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "22d74d6b020c3a2dd7387a2ac11ef2eb949e974a425f8f6e802e4a5cfdc2080c"
+    },
+    {
+      "doc_id": "replicaset",
+      "title": "ReplicaSet",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/replicaset/",
+      "source_path": "content/en/docs/concepts/workloads/controllers/replicaset.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "7454015c86ae79147bf78108dccdf614594906555755f21d7328df6ad0b16bcf"
+    },
+    {
+      "doc_id": "statefulset",
+      "title": "StatefulSets",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/",
+      "source_path": "content/en/docs/concepts/workloads/controllers/statefulset.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "f15adff515baf8cf664f172ea92df7c35b27cd3856fab25ef4aaee954c5c26f6"
+    },
+    {
+      "doc_id": "daemonset",
+      "title": "DaemonSet",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/",
+      "source_path": "content/en/docs/concepts/workloads/controllers/daemonset.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "3fef9dc1f1d92e7373035dc9c083e85891480098f0b554bc05aaace996e7aeb3"
+    },
+    {
+      "doc_id": "job",
+      "title": "Jobs",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/job/",
+      "source_path": "content/en/docs/concepts/workloads/controllers/job.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "a8cb8e2ac6b4fee7ecfca331f0f5402d5f9a2ec14db5cd3dcc38129b60f6297a"
+    },
+    {
+      "doc_id": "cron-jobs",
+      "title": "CronJob",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/",
+      "source_path": "content/en/docs/concepts/workloads/controllers/cron-jobs.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "a538f6a1886966c25a687aac29f5ebf2fabc399c9429f0c4de89ba5eb0fc3eef"
+    },
+    {
+      "doc_id": "ttlafterfinished",
+      "title": "Automatic Cleanup for Finished Jobs",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/ttlafterfinished/",
+      "source_path": "content/en/docs/concepts/workloads/controllers/ttlafterfinished.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "6d2e952bc3e5eb6ea3ab3106ddfc02bced985da64d1a6854be6739165e6dce79"
+    },
+    {
+      "doc_id": "horizontal-pod-autoscale",
+      "title": "Horizontal Pod Autoscaling",
+      "url": "https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/",
+      "source_path": "content/en/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "fb0fb4093013d788a8f72f0d47105c965ae80dff54b664baf58db71a0bb15ae1"
+    },
+    {
+      "doc_id": "pod-lifecycle",
+      "title": "Pod Lifecycle",
+      "url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/",
+      "source_path": "content/en/docs/concepts/workloads/pods/pod-lifecycle.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "9588b4dc962ef4e5c07e482b24696d25e9355fd42a91799619d26d645ab6edd8"
+    },
+    {
+      "doc_id": "init-containers",
+      "title": "Init Containers",
+      "url": "https://kubernetes.io/docs/concepts/workloads/pods/init-containers/",
+      "source_path": "content/en/docs/concepts/workloads/pods/init-containers.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "e5c397de397ad0864de53d34a3cd43372155bb77b69d78ea111a060c862fbc76"
+    },
+    {
+      "doc_id": "sidecar-containers",
+      "title": "Sidecar Containers",
+      "url": "https://kubernetes.io/docs/concepts/workloads/pods/sidecar-containers/",
+      "source_path": "content/en/docs/concepts/workloads/pods/sidecar-containers.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "25660e2d3361d0c2005f46a0431900b90cae0787c9bb5509e14f4a5e46dc34c8"
+    },
+    {
+      "doc_id": "disruptions",
+      "title": "Disruptions",
+      "url": "https://kubernetes.io/docs/concepts/workloads/pods/disruptions/",
+      "source_path": "content/en/docs/concepts/workloads/pods/disruptions.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "1f5fd5db0ccf9590fc31bc82021b8bdba6139e1902faf02206789d34b9435ccb"
+    },
+    {
+      "doc_id": "pod-qos",
+      "title": "Pod Quality of Service Classes",
+      "url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-qos/",
+      "source_path": "content/en/docs/concepts/workloads/pods/pod-qos.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "8094bfadb26dff42b096cabf28f5be7833cde2c81f1b0cfac0e6bb62919fccad"
+    },
+    {
+      "doc_id": "probes",
+      "title": "Liveness, Readiness, and Startup Probes",
+      "url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/",
+      "source_path": "content/en/docs/concepts/workloads/pods/probes.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "ae5d959918b90480736c22f5d752df9314b0758508f86c19c2f79f3f5f4720ff"
+    },
+    {
+      "doc_id": "ephemeral-containers",
+      "title": "Ephemeral Containers",
+      "url": "https://kubernetes.io/docs/concepts/workloads/pods/ephemeral-containers/",
+      "source_path": "content/en/docs/concepts/workloads/pods/ephemeral-containers.md",
+      "license": "CC BY 4.0",
+      "retrieved": "2026-12-06",
+      "sha256": "d7a7a75cef2a3463dd1a213f6eed8b913ae1bc9aa417acac81e578b8965648be"
+    }
+  ]
+}
