@@ -171,7 +171,12 @@ def plot_retrieval(configs: list[dict[str, Any]]) -> None:
 def plot_tradeoff(table: dict[str, dict[str, Any]]) -> None:
     fig, ax = plt.subplots(figsize=(7.2, 3.6))
     # Quote enforcement and the gate change no decision on the test split, so they are omitted.
-    names = ["closed book", "fixed k5 + quotes", "structured k5 + quotes", "structured k10 + quotes"]
+    names = [
+        "closed book",
+        "fixed k5 + quotes",
+        "structured k5 + quotes",
+        "structured k10 + quotes",
+    ]
     for key, color, shift, label in (
         ("answer_correctness", BLUE, -0.2, "correct on answerable (n=30)"),
         ("abstention_on_unanswerable", ORANGE, 0.2, "abstains on unanswerable (n=15)"),
